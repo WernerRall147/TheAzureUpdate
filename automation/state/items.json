@@ -893,6 +893,74 @@
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
     },
     {
+      "change_type": "new",
+      "content_hash": "sha256:0b6396cece96e66de47c1278967d342c498e510cec801e8716a293017cb20e90",
+      "content_type": "release-note",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "473739061",
+      "id": "agent-framework-releases-ai-foundry-473739061",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-08T15:16:29Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "release"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Agent Framework releases",
+      "source_tier": 2,
+      "source_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+      "summary": "Added agent framework core , agent framework hyperlight , agent framework monty : Preserve MCP server information flow labels on generated tool results and retain restrictions across retries, persistence, and replay ( 9879) samples : Add a Freehand inspired harness example ( 10631) Changed agent framework core : [BREAKING] Reject absolute, rooted, and drive prefixed FileCheckpointStorage IDs before path resolution; use relative checkpoint IDs such as ./Round A ( 10479) agent framework tools : [BREAKING] Require full paths for configured shells and Docker runtimes, reject relative PATH entries, and rename confine workdir to disable workdir reset on each call ( 10318, 10487) Migration: Pass a full path to shell , AGENT FRAMEWORK SHELL , and the required DockerShellTool(docker binary=...) . On Linux and macOS, provide a PATH containing at least one absolute directory when using LocalShellTool(clean env=True) . Replace confine workdir=True by omitting the option; replace confine workdir=False with disable workdir reset on each call=True . Commands no longer discover executables through relative PATH entries; invoke a local executable with ./tool or .\\tool . agent framework monty : R...",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "python-1.27.0",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:0c8a509fe88578e64afffcf6120d495bb4018f7ea0b287346afdec8c2ba25c2f",
+      "content_type": "release-note",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "473781145",
+      "id": "agent-framework-releases-ai-foundry-473781145",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-08T13:31:11Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "release"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Agent Framework releases",
+      "source_tier": 2,
+      "source_url": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0",
+      "summary": "[1.29.0] 2026 12 07 Added Microsoft.Agents.AI : Opt in to saving the user message and partial assistant reply when streaming is cancelled. Set PersistPartialMessagesOnCancellation for the agent or override it for one run ( 9790 by @marcominerva). Microsoft.Agents.AI.Workflows : Workflow agents expose the originating executorId in response updates' additional properties ( 7934 by @baywet). A2A and Foundry samples : Add a basic A2A agent sample and demonstrate tool search in the Foundry Toolbox MCP sample. The separate Foundry A2A project is scaffolding only; it does not ship a package or implement the protocol ( 10340 by @SergeyMenshykh, 10499 by @rogerbarreto, 10244 by @SergeyMenshykh). Community projects : List CommunityToolkit.VectorData.Milvus in the .NET catalog ( 10388 by @Laurianti). Changed .NET targets : [BREAKING] Add net11.0 support and remove net8.0 and net9.0 assets. The repository SDK moved through 10.0.404 to 11.0.100 ( 10399 by @rogerbarreto, 10386 by @rogerbarreto, 10341 by @SergeyMenshykh). Migration: Retarget modern .NET applications to net10.0 or net11.0 and use the matching SDK. The existing netstandard2.0 and net472 targets remain where the packages already...",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "dotnet-1.29.0",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
       "change_type": "updated",
       "content_hash": "sha256:46e6fa7b62e331e6a9ae6727be9b383955036b71374f92e7cf741b2b46b263d3",
       "content_type": "update",
@@ -1577,6 +1645,768 @@
         "operational-excellence"
       ],
       "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:67928b9a5ba6b6a50718e9117ee95bcf273417956042a075122ead2accb85015",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581303",
+      "id": "azure-updates-ai-foundry-581303",
+      "lifecycle": "ga",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-24T16:49:39Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581303",
+      "summary": "Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, search applications and AI agents return content based on each user's access. This reduces the need to cre",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[Launched] Generally Available: Use Azure Storage permissions in Azure AI Search and Foundry IQ",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:00596c943f05d673de2e203eb39f23e1ec764f7008b962aef4338436c1e707f1",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581318",
+      "id": "azure-updates-ai-foundry-581318",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-24T16:45:59Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581318",
+      "summary": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "pricing",
+      "content_hash": "sha256:dee0561f13e3e1434d84df3c753c1a03ec0106dbe4887bf2e3407db9126a6ece",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "consumption",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581323",
+      "id": "azure-updates-ai-foundry-581323",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-24T16:43:40Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581323",
+      "summary": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
+      "waf_pillars": [
+        "cost-optimization",
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:851815762d109bebcc2c13ec8c053d6ab51e0c86e13d4f0f8746085b6d2fb757",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581328",
+      "id": "azure-updates-ai-foundry-581328",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-24T16:42:20Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581328",
+      "summary": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:3dcca75eb67847f23d0d5bfb2f9c20795c5d6c75029a2822652284abc80a270c",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581333",
+      "id": "azure-updates-ai-foundry-581333",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T21:16:32Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581333",
+      "summary": "Foundry IQ adds Enterprise Knowledge Graph as a knowledge source for questions that depend on relationships across your content.During indexing, it extracts entities and relationships from unstructured content, guided by an ontology you provide. Agents ca",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:d01201bce58a448849fd91620d27391913c21a9aa3139de61e0a9f0c9cfe4841",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581338",
+      "id": "azure-updates-ai-foundry-581338",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T21:15:04Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581338",
+      "summary": "In Microsoft Foundry, Guardrails helps developers configure runtime safety controls for agents, including classifiers, deterministic rules, and LLM-based judges.When an administrator policy requires controls for a project, Guardrails surfaces those requir",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Updated Guardrails experience in Microsoft Foundry",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:3121c6be0e9ab63e84d9f7275027c12725c0e58dfb167bec82352aa6d51d7f62",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581343",
+      "id": "azure-updates-ai-foundry-581343",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T21:13:44Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581343",
+      "summary": "Foundry IQ can use an iterative retrieval model to break complex questions into focused searches. The model reviews search results and searches again when needed, within a configured budget, then passes the retrieved evidence to the model that answers the",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: IQ Retriever Zero in Foundry IQ",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:6fe27e19d4a15122ec18621ec1d1afe81232fd204cf29d9e1ce7ffea02e503fc",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581353",
+      "id": "azure-updates-ai-foundry-581353",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T21:12:25Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581353",
+      "summary": "Azure Speech in Foundry Tools provides HD V3 voices with style and instruction control in public preview.Use supported controls to shape voice delivery for voice agents, narration, and other speech experiences.Learn more.",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[Launched] Public Preview: Style and instruction control for HD V3 voices in Azure Speech in Foundry Tools",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:ae3520d7637732011766b1020541021d13e95e9caf44a8a74dcd4e841cf3c1b7",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581358",
+      "id": "azure-updates-ai-foundry-581358",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T21:11:23Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581358",
+      "summary": "Human annotation for agent evaluations is in public preview in Microsoft Foundry, as announced in the Microsoft IQ launch blog.Reviewers can add ratings, tags, comments, and expected outputs to agent traces. Use annotated conversation traces to build eval",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Human annotation for agent evaluations in Microsoft Foundry",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:d5bf2ebdb6dc0859fea5dd454cde0d0148ff500167e96e1eb8981765e70ad93f",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581363",
+      "id": "azure-updates-ai-foundry-581363",
+      "lifecycle": "ga",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T21:10:07Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581363",
+      "summary": "In Microsoft Foundry, insights analyze agent traces to surface recurring patterns and group related issues.Review an insight and its supporting traces to investigate common failures and decide what to improve first.Use agent optimizer to test potential fi",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[Launched] Generally Available: Agent insights in Microsoft Foundry",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:a33f25f644a300d92fda81a34089a14bee0a32059c4f2fd93d7df66b85f9a67c",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581368",
+      "id": "azure-updates-ai-foundry-581368",
+      "lifecycle": "ga",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T21:08:46Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581368",
+      "summary": "Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account or scheduled indexer.Learn more.",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[Launched] Generally Available: Files knowledge source for Foundry IQ",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:2a43c24d6104efc970b8f97cc088739d13a27d5e46d71a7abd3dc504f055e4aa",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581378",
+      "id": "azure-updates-ai-foundry-581378",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T20:32:57Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581378",
+      "summary": "Microsoft Foundry now lets you use model router without deploying it first. In a region that supports model router, set model to auto in a Responses or Chat Completions request to your Foundry resource.By default, Auto uses the Balanced routing mode acros",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Call model router without a deployment in Microsoft Foundry",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:7bee411bc05c89f38df753668790897be6c6f164b7f25d3d8cb5c0c6f503ecb1",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581383",
+      "id": "azure-updates-ai-foundry-581383",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T20:31:40Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581383",
+      "summary": "Model router in Microsoft Foundry supports the Messages API in public preview. Messages-based applications and coding tools can use automatic model selection while keeping the Anthropic request and response format.Messages requests route only to supported",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:a9ac49112621d45ddebca46359e42957bfe2fc57d4ca28ce5cf2d372904db84f",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581388",
+      "id": "azure-updates-ai-foundry-581388",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T20:29:36Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581388",
+      "summary": "Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview. This helps you use capacity you already have while model router selects a model for each request.After selecting a model, model router f",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Use your model deployments with model router in Microsoft Foundry",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:4dcb4b61edcbda9a6d4d0298ba225edee0323eacac29569652d16353b9eca833",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581393",
+      "id": "azure-updates-ai-foundry-581393",
+      "lifecycle": "ga",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T20:28:24Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581393",
+      "summary": "Model router in Microsoft Foundry now supports the Responses API protocol in general availability on both resource and project endpoints. Set model to your model router deployment name to add automatic model selection to Responses-based applications and a",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[Launched] Generally Available: Model router now supports the Responses API protocol in Microsoft Foundry",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:74704dd48e5e0e5d2ee08ae37290ffd6c4dd2264201ca74dcf3d097b2915eaf2",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581398",
+      "id": "azure-updates-ai-foundry-581398",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T20:15:53Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581398",
+      "summary": "Automatic model selection in AI Gateway uses model router from Microsoft Foundry to rank the models behind a model alias for each request. The gateway combines that ranking with the alias's priorities and weights to select a backend, while its access cont",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Use model router with AI Gateway",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:03073766e27a0b560e149315060ecce9712fdd9a2399b6fc0fa7d7a8b2719364",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581478",
+      "id": "azure-updates-ai-foundry-581478",
+      "lifecycle": "ga",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T20:13:42Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581478",
+      "summary": "Foundry Toolkit for Visual Studio Code now deploys hosted agents from prebuilt images in customer-managed container registries, including registries other than Azure Container Registry. Choose the matching registry connection in your Foundry project; the",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[Launched] Generally Available: Deploy hosted agents from your own container registry in Foundry Toolkit for VS Code",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:10121690977f081cfdba92ed9d34206510ceffe1cea71b233a4a04ed0832a9c5",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581483",
+      "id": "azure-updates-ai-foundry-581483",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-24T16:52:07Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581483",
+      "summary": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to the agent's instructions and function-calling tool descri",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:0f24b4c3b0192c9fb130a78edacba05cad1c07cd33bd599da3072b88c257049b",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "581498",
+      "id": "azure-updates-ai-foundry-581498",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-24T16:50:47Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "AI + machine learning",
+        "Microsoft Foundry",
+        "Features",
+        "Microsoft Ignite"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=581498",
+      "summary": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the gateway-routed en",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
     },
     {
       "change_type": "updated",
@@ -2463,6 +3293,80 @@
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
     },
     {
+      "change_type": "security",
+      "content_hash": "sha256:8de4a43a2bcb19cfe2524ae56ceb5ea03ee4cb27fd95760979afebab145e2874",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/11/iis-security-update-app-service-windows",
+      "id": "app-service-blog-app-service-25093aa39ed8",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-11T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        ""
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/11/iis-security-update-app-service-windows.html",
+      "summary": "Update (11 December 2026): The IIS security update for CVE-2026-105519 has been applied across the App Service for Windows platform. Additional front-end protections are in place. Restart your application to ensure it runs with the updated components.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "IIS Security Updates on Azure App Service for Windows",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:2db658532ac75d3f4b48d05ea9eff4d1178cb8ac0ddd03f5b3dca4ad085f76e4",
+      "content_type": "update",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/10/app-service-ignite-2026-standup-recap",
+      "id": "app-service-blog-app-service-25bf3358f087",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "",
+        "",
+        ""
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/10/app-service-ignite-2026-standup-recap.html",
+      "summary": "Getting an app online is one job; keeping it secure and available is another. In the December Azure App Service Community Standup: Azure App Service Ignite 2026 Recap, the team showed how App Service can take on more of both, from hosting a component for end-to-end testing to managing platform updates and regional replicas.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "Azure App Service Community Standup: Ignite 2026 Recap",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
       "change_type": "updated",
       "content_hash": "sha256:108cc06644be1833d6679bf2d4160dbe2469433e23b7c1ae996c1392cd248953",
       "content_type": "update",
@@ -2531,6 +3435,76 @@
         "performance-efficiency"
       ],
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:e06a9bf7e3022410ebeea31f83f0d529f82b9ae60b2acdeb905543faf53b308a",
+      "content_type": "update",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/11/23/linux-developer-experience-roundup",
+      "id": "app-service-blog-app-service-3f51b86aa7cb",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/11/23/linux-developer-experience-roundup.html",
+      "summary": "Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App Service works internally to get your app running, understand what it is doing, and keep it healthy.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "Deploy faster, fix faster: six months of developer experience improvements on Azure App Service for Linux",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "security",
+      "content_hash": "sha256:12b3fa6ac786722cc737ca66fe8ff308c79664fb06ce52946b841bc93ef9c5be",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/10/React2Shell-Security-Update-for-Azure-Static-Web-Apps",
+      "id": "app-service-blog-app-service-762657377dad",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-10T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        ""
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/10/React2Shell-Security-Update-for-Azure-Static-Web-Apps.html",
+      "summary": "CVE-2025-55182 (React2Shell), a critical remote code execution vulnerability affecting React Server Components and frameworks that use them, including Next.js, was disclosed in December 2025. If your Azure Static Web Apps application still runs an affected version, update it as soon as possible. Azure Static Web Apps is taking additional steps to help protect customers, but these do not replace application updates.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "React2Shell Security Update for Azure Static Web Apps",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
     },
     {
       "change_type": "updated",
@@ -2696,6 +3670,76 @@
         "performance-efficiency"
       ],
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:c2ff39d55c42b3462cb33267f79c4a698d6df62b45ef80cacb28a665d32b675f",
+      "content_type": "update",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/02/app-service-end-to-end-tls-basic-tier",
+      "id": "app-service-blog-app-service-cfb38dfde6cb",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-02T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/02/app-service-end-to-end-tls-basic-tier.html",
+      "summary": "End-to-end TLS encryption on Basic and Standard App Service plans",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "End-to-end TLS encryption on Basic and Standard App Service plans",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "security",
+      "content_hash": "sha256:194f3544069a026777ef98cbd615879deeab03b8d49a2a7367e5481ce7a5f9ef",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/08/dotnet-framework-security-update-app-service-windows",
+      "id": "app-service-blog-app-service-d5c251a54526",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-08T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        ""
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/08/dotnet-framework-security-update-app-service-windows.html",
+      "summary": "Update (10 December 2026): Azure App Service continues to advance deployment of the security updates across the platform. Deployment timing may vary by environment. Customers can review the runtime verification guidance below to assess their application\u2019s update status. App Service Environment customers can initiate an available upgrade using the steps in this post. Microsoft has protections in place for the App Service platform and is actively monitoring for malicious activity while the update completes. For security reasons we don\u2019t describe them in detail. They add to, but don\u2019t replace, the update and the steps you can take to limit exposure.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": ".NET Framework Security Updates on Azure App Service for Windows",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
     },
     {
       "change_type": "new",
@@ -2891,6 +3935,52 @@
         "performance-efficiency"
       ],
       "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:d1ea6973df40e61f3100040f284797b4c9a37862f8bbf63718269996df4b37ef",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "582748",
+      "id": "azure-updates-app-service-582748",
+      "lifecycle": "ga",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-07T18:20:41Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "Compute",
+        "Mobile",
+        "Web",
+        "Containers",
+        "Internet of Things",
+        "App Service",
+        "Azure Functions",
+        "Feature",
+        "Post Quantum Crypto"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=582748",
+      "summary": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768.The rollo",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
     },
     {
       "change_type": "updated",
@@ -3167,6 +4257,41 @@
       "supporting_urls": [],
       "technology": "azure-sql",
       "title": "Refactor your database with SQL projects in VS Code",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:bf443ae7c8ae45edb63420fcc59fae67b9a528b615aba4cd9b751d6c72ad5b76",
+      "content_type": "update",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "https://devblogs.microsoft.com/azure-sql/?p=7918",
+      "id": "azure-sql-blog-azure-sql-75dcad0c58d1",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-30T11:47:37Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Azure SQL"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure SQL engineering blog",
+      "source_tier": 2,
+      "source_url": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
+      "summary": "Under the Hood: The Research Behind Microsoft SQL, part 4 This is a really interesting type of engineering paper. No new architecture, no new theory. Just a team looking hard at a bottleneck everyone had accepted for twenty years, and removing it. The bottleneck was a single byte. Yes, really. Concurrent Updates to Pages with [\u2026]",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "Your server wasn\u2019t slow, it was waiting. We fixed it with this paper",
       "waf_pillars": [
         "operational-excellence",
         "performance-efficiency"
@@ -3926,6 +5051,42 @@
     },
     {
       "change_type": "updated",
+      "content_hash": "sha256:faf593b324f09bd96d090c2bd7fb31c322f7039f9e67a4a1f9b57db4ebc8f8e2",
+      "content_type": "update",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "https://devblogs.microsoft.com/azure-sql/?p=8037",
+      "id": "azure-sql-blog-azure-sql-e85b2ef83e62",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-10T17:37:42Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "AI",
+        "Azure SQL"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure SQL engineering blog",
+      "source_tier": 2,
+      "source_url": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
+      "summary": "That\u2019s a wrap (almost) on 2026! I\u2019m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first every SQLCon, but also because that\u2019s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off at [\u2026]",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "Year in Review: Microsoft SQL updates in 2026",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "updated",
       "content_hash": "sha256:2126898338019ca15ff7d2742276c88bd38ea30b240497cb9571ac2c7524d75e",
       "content_type": "update",
       "csa_outcomes": [
@@ -4093,7 +5254,7 @@
     },
     {
       "change_type": "updated",
-      "content_hash": "sha256:615ca33a7d81789fb20edc0b90470faf412c249a0f39efd1922caea3fb7e26d2",
+      "content_hash": "sha256:0e5fc20d88d73c80fa925cb5cea5589ff8cb3dbc4910ec9b2684e2a9d03c0c1c",
       "content_type": "docs",
       "csa_outcomes": [
         "skilling"
@@ -4103,7 +5264,7 @@
       "external_id": "https://learn.microsoft.com/azure/azure-sql/database/doc-changes-updates-release-notes-whats-new?view=azuresql",
       "id": "azure-sql-whats-new-azure-sql-8999052287d7",
       "lifecycle": "unknown",
-      "observed_at": "2026-10-02T09:53:07Z",
+      "observed_at": "2026-12-12T18:29:25Z",
       "published_at": null,
       "publisher": "Microsoft",
       "raw_categories": [
@@ -4116,7 +5277,7 @@
       "source_name": "Azure SQL Database what's new",
       "source_tier": 1,
       "source_url": "https://learn.microsoft.com/azure/azure-sql/database/doc-changes-updates-release-notes-whats-new?view=azuresql",
-      "summary": "Applies to: Azure SQL Database Azure SQL Database Azure SQL Managed Instance SQL Server on Azure VMs This article summarizes the documentation changes associated with new features and improvements in the recent releases of Azure SQL Database. For more information about Azure SQL Database, see What is Azure SQL Database? Tip Deploy Azure SQL Database for free, for the life of your Azure subscription. This free offer provides up to ten free General Purpose databases, each with 100,000 vCore seconds of compute, every month. For more announcements, discussion, and community content, see the Azure SQL Database blog. Preview The following table lists the features of Azure SQL Database that are currently in preview. Note Features currently in preview are available under supplemental terms of use, review for legal terms that apply to Azure features that are in beta, preview, or otherwise not yet released into general availability. Azure SQL Database provides previews to give you a chance to evaluate and share feedback with the product group on features before they become generally available (GA). | Feature | Details | | | | | AES keys for transparent data encryption | The TDE protector...",
+      "summary": "Applies to: Azure SQL Database Azure SQL Database Azure SQL Managed Instance SQL Server on Azure VMs This article summarizes the documentation changes associated with new features and improvements in the recent releases of Azure SQL Database. For more information about Azure SQL Database, see What is Azure SQL Database? Tip Deploy Azure SQL Database for free, for the life of your Azure subscription. This free tier provides up to ten free General Purpose databases, each with 100,000 vCore seconds of compute, every month. For more announcements, discussion, and community content, see the Azure SQL Database blog. Preview The following table lists the features of Azure SQL Database that are currently in preview. Note To review the legal terms that apply to Azure features that are in beta, preview, or otherwise not yet released into general availability, see supplemental terms of use. Azure SQL Database provides previews to give you a chance to evaluate and share feedback with the product group on features before they become generally available (GA). | Feature | Details | | | | | Availability metric | Availability is now a metric in the Azure Monitor metrics. Driven by a variety of u...",
       "supporting_urls": [],
       "technology": "azure-sql",
       "title": "What's new in Azure SQL Database?",
@@ -4827,6 +5988,47 @@
       "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
     },
     {
+      "change_type": "new",
+      "content_hash": "sha256:64c8f3781b44001a3370848674183c3c7e9386fc8eb26346dc6639e5613ef7b9",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "582195",
+      "id": "azure-updates-azure-sql-582195",
+      "lifecycle": "ga",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-30T21:03:47Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure SQL Database",
+        "Feature"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=582195",
+      "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
       "change_type": "security",
       "content_hash": "sha256:0893b195d5bff80c6fabf0384ab3da2c7ae1fd8c40bbd7d84f0f103142982168",
       "content_type": "security",
@@ -5475,6 +6677,83 @@
     },
     {
       "change_type": "updated",
+      "content_hash": "sha256:687de3c73ad8175378ba72b2d3c434a382bbe6aba574a95b5bd314fa98dc5da7",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://devblogs.microsoft.com/cosmosdb/?p=13320",
+      "id": "cosmos-db-blog-cosmos-db-e2ff1afae7ea",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-24T21:39:03Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Azure Cosmos DB for NoSQL"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure Cosmos DB engineering blog",
+      "source_tier": 2,
+      "source_url": "https://devblogs.microsoft.com/cosmosdb/all-or-nothing-distributed-transactions-in-azure-cosmos-db/",
+      "summary": "Azure Cosmos DB for NoSQL can now commit writes across partition keys, containers, and databases as one atomic unit. Distributed transactions are currently in public preview. Every operation commits, or none of them do. Previously, applications that needed atomic operations across multiple logical partitions often relied on application-managed patterns such as sagas and compensating transactions. [\u2026]",
+      "supporting_urls": [],
+      "technology": "cosmos-db",
+      "title": "All or nothing: distributed transactions in Azure Cosmos DB",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "security",
+      "content_hash": "sha256:ddb1bfe2202ef0e0a4272bd81a0428512788cb319b6e986402b6a3ad6d7598b6",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://devblogs.microsoft.com/cosmosdb/?p=13354",
+      "id": "cosmos-db-blog-cosmos-db-e5eb90838cca",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-30T16:13:37Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Azure Cosmos DB",
+        "Security",
+        "Ransomware",
+        "security"
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure Cosmos DB engineering blog",
+      "source_tier": 2,
+      "source_url": "https://devblogs.microsoft.com/cosmosdb/new-ransomware-recovery-guidance-for-azure-cosmos-db/",
+      "summary": "Practical guidance for preparing for a cyberattack and recovering a trusted environment. New ransomware recovery guidance for Azure Cosmos DB is now available on Microsoft Learn. It walks through preparing your accounts, responding to unauthorized access, selecting a clean recovery point, and restoring data. It also covers the checks needed before applications reconnect and the [\u2026]",
+      "supporting_urls": [],
+      "technology": "cosmos-db",
+      "title": "New ransomware recovery guidance for Azure Cosmos DB",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
+    },
+    {
+      "change_type": "updated",
       "content_hash": "sha256:25c275348ae9630db3e91a0a0d1b2f8e90e3ec8b4a8a388c9b2a3fa29bb8c248",
       "content_type": "update",
       "csa_outcomes": [
@@ -5510,7 +6789,7 @@
     },
     {
       "change_type": "updated",
-      "content_hash": "sha256:2a8fca5d5c303421d6449763c8211a5243a9c1649c52d0358f6ba085203d0fd0",
+      "content_hash": "sha256:360844af8ab16b97d7e90e6f7a37486fe27692189550bc451346c93589543b08",
       "content_type": "docs",
       "csa_outcomes": [
         "skilling"
@@ -5520,7 +6799,7 @@
       "external_id": "https://learn.microsoft.com/azure/cosmos-db/",
       "id": "cosmos-db-documentation-cosmos-db-3d7e636fcfce",
       "lifecycle": "unknown",
-      "observed_at": "2026-07-21T11:30:00Z",
+      "observed_at": "2026-12-12T18:29:25Z",
       "published_at": null,
       "publisher": "Microsoft",
       "raw_categories": [
@@ -5533,7 +6812,7 @@
       "source_name": "Azure Cosmos DB documentation",
       "source_tier": 1,
       "source_url": "https://learn.microsoft.com/azure/cosmos-db/",
-      "summary": "Fully managed, distributed NoSQL, relational, and vector database for modern app development. High performance, high availability, and support for open source PostgreSQL, MongoDB, and Apache Cassandra. Build cloud native apps effortlessly. Overview Introduction to Azure Cosmos DB Architecture Vector Database in Azure Cosmos DB Reference Pricing Training Certification Azure Cosmos DB Developer Specialty Training Certification Azure Developer Associate Tutorial AI agents with Azure Cosmos DB Get started Azure Cosmos DB Emulator Get started Azure Cosmos DB Agent Kit APIs Choose from multiple APIs that provide compatibility with popular NoSQL and relational database models for modern applications. NoSQL Build applications using native SQL queries with automatic indexing and schema flexibility for document based workloads. SQL queries Model document data MongoDB Migrate existing MongoDB applications seamlessly with full wire protocol compatibility and familiar MongoDB tools. Supported features and syntax Mapping consistency levels Extension commands See more Apache Cassandra Build highly scalable applications using the Cassandra Query Language (CQL) with automatic global distribution...",
+      "summary": "Fully managed, distributed NoSQL, relational, and vector database for modern app development. High performance, high availability, and support for open source PostgreSQL, MongoDB, and Apache Cassandra. Build cloud native apps effortlessly. Overview Explore Azure DocumentDB (separate service) Overview Introduction to Azure Cosmos DB Architecture Vector Database in Azure Cosmos DB Reference Pricing Tutorial AI agents with Azure Cosmos DB Get started Azure Cosmos DB Emulator Get started Azure Cosmos DB Agent Kit MongoDB compatible applications Start with Azure DocumentDB for MongoDB compatible applications, or explore Azure Cosmos DB for MongoDB (RU) for request unit based workloads. Azure DocumentDB (separate service) Explore Azure DocumentDB first for MongoDB compatible applications. It is a separate managed Azure service. Explore Azure DocumentDB Migrate MongoDB to Azure DocumentDB Azure Cosmos DB for MongoDB (RU) For request unit based workloads, explore Azure Cosmos DB for MongoDB (RU) as a separate alternative. Supported features and syntax Mapping consistency levels Extension commands See more Other Azure Cosmos DB APIs Choose from multiple APIs that provide compatibility wi...",
       "supporting_urls": [],
       "technology": "cosmos-db",
       "title": "Azure Cosmos DB documentation",
@@ -5896,6 +7175,78 @@
       "supporting_urls": [],
       "technology": "cosmos-db",
       "title": "3.64.0-preview.2",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:d429aa5e7fc245049544dca125d1dfcdb28ee9c5d1294802fc966e4a8560d94a",
+      "content_type": "release-note",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "477782994",
+      "id": "cosmos-dotnet-releases-cosmos-db-477782994",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-11T06:58:31Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "release"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure Cosmos DB .NET SDK releases",
+      "source_tier": 2,
+      "source_url": "https://github.com/Azure/azure-cosmos-dotnet-v3/releases/tag/3.65.0",
+      "summary": "See changelog for details. NuGet: https://www.nuget.org/packages/Microsoft.Azure.Cosmos/3.65.0",
+      "supporting_urls": [],
+      "technology": "cosmos-db",
+      "title": "3.65.0",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:640749695733d73b3fc2ec57796b2c17bd34bda4cda2140302f8716721678806",
+      "content_type": "release-note",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "477785321",
+      "id": "cosmos-dotnet-releases-cosmos-db-477785321",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-11T07:01:23Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "pre-release"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure Cosmos DB .NET SDK releases",
+      "source_tier": 2,
+      "source_url": "https://github.com/Azure/azure-cosmos-dotnet-v3/releases/tag/3.66.0-preview.0",
+      "summary": "See changelog for details. NuGet: https://www.nuget.org/packages/Microsoft.Azure.Cosmos/3.66.0 preview.0",
+      "supporting_urls": [],
+      "technology": "cosmos-db",
+      "title": "3.66.0-preview.0",
       "waf_pillars": [
         "operational-excellence",
         "performance-efficiency"
@@ -9797,6 +11148,40 @@
     },
     {
       "change_type": "incident",
+      "content_hash": "sha256:0fc04ca0a6bd42a7a4ffec8397cc72a1a0e715ce5706800419a81ab48e61dd65",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/v78mpshn6902",
+      "id": "github-status-history-github-4675c274dfab",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-04T02:30:11Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/v78mpshn6902",
+      "summary": "Dec 4, 02:30 UTC Resolved - On December 4, 2026, between 00:25 UTC and 01:37 UTC, GitHub Actions, Copilot agent sessions, and code search experienced degraded availability on github.com. In GitHub Actions, an average of 11.85% of workflow runs experienced start delays (peaking at 33.91%), 0.01% failed with infrastructure errors (peaking at 0.07%), some REST API job-detail requests timed out, and workflow logs appeared stale until about 02:40 UTC (resolved at 02:30 UTC). For Copilot agent sessions, live session updates frequently failed to load, with 9.25% of service requests failing on average (peaking at 15.58%) between 00:25 and 01:31 UTC. For code search, about 2.8% of searches failed between 00:25 and 01:30 UTC, mostly GraphQL API searches. The disruption occurred after routing changes during network gateway maintenance triggered aggressive cache client reconnections across multiple services, exceeding a shared cross-region gateway's connection limit and causing timeouts. We mitigated the incident by disabling recent cross-region cache routing changes and shifting affected traffic away from that gateway. We have since moved high-volume Actions cache traffic to a higher-capac...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Incident with Actions",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
       "content_hash": "sha256:e54a745ed9ff1b88ef726cee15c9606219ff7b154fdf8f34f127f5075dc3c534",
       "content_type": "status",
       "csa_outcomes": [
@@ -9831,6 +11216,74 @@
     },
     {
       "change_type": "incident",
+      "content_hash": "sha256:2a92ec7c076825db87a62accdbc47d03c7864679ba078becb1fc0ad1f17e6936",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
+      "id": "github-status-history-github-533d9804e4da",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-03T11:57:58Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
+      "summary": "Dec 3, 11:57 UTC Resolved - On December 3, 2026, from 11:13 to 11:56 UTC, an infrastructure issue caused elevated errors for the MAI Code 2 model in GitHub Copilot. About 32.4% of requests to the model failed during this period, with a peak of 59.0%. No other models were impacted and users could use alternate models or Fusion. We are improving how Copilot handles overload to reduce the impact of similar incidents. Dec 3, 11:56 UTC Monitoring - The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability. Dec 3, 11:53 UTC Update - Error rates affecting MAI Code 2 have declined significantly and are now near normal. We\u2019re continuing to monitor for sustained recovery. Dec 3, 11:49 UTC Update - Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate. Dec 3, 11:43 UTC Update - Copilot AI Model Providers is experiencing degraded availability. We are continuing to investigate. Dec 3, 11:39 UTC Update - We are investigating elevated error rates affecting GitHub Copilot requests using the MAI Code 2 model. Initial findings suggest that high volumes of uncached input tokens are contributing to capa...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Disruption with some GitHub services",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:6931da8a6a078ab19cee24fdc229a2061cf5a2540157589f075105160aa7f8b0",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
+      "id": "github-status-history-github-547076a0bd02",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-24T14:14:05Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
+      "summary": "Nov 24, 14:14 UTC Resolved - On November 24, 2026, from 13:09 to 14:04 UTC, GitHub Copilot users experienced increased errors when using MAI Code 2. On average, 30.59% of requests failed, with a peak of 61.0%. Errors returned to normal by 14:04 UTC. Other models were not affected. A burst of anomalous traffic sent prompts that couldn\u2019t use cached data, overloading available processing capacity and causing requests to fail. Since this incident, we\u2019ve added guardrails to handle anomalous usage, increased capacity, and adjusted capacity planning to leave more headroom. We\u2019re also adding alerts so we can catch this kind of overload sooner. Nov 24, 14:05 UTC Update - The issues with our upstream model provider have been resolved, and MAI Code 2 is once again available in Copilot products and IDE surfaces. We will continue monitoring to ensure stability, but mitigation is complete. Nov 24, 14:04 UTC Monitoring - The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability. Nov 24, 13:46 UTC Update - We have been working with the upstream provider and applying mitigations, and are seeing improvement in availability for MAI Code 2 across...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Degraded Availability for MAI Code 2 in Copilot",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
       "content_hash": "sha256:f021ebe21dde491414f216ef7d66aacebc7290bdc69e024b2c57a2a3ee9b8dde",
       "content_type": "status",
       "csa_outcomes": [
@@ -9857,6 +11310,108 @@
       "supporting_urls": [],
       "technology": "github",
       "title": "Incident with Actions",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:4583e9b10c8814e18e592f2f16e4a94aa4c3fb2e277e22601a3c8284c174b729",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
+      "id": "github-status-history-github-5ac448d511c1",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-25T01:15:18Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
+      "summary": "Nov 25, 01:15 UTC Resolved - Between 23:10 UTC on November 24, 2026 and 01:15 UTC on November 25, 2026, code suggestions in IDEs with GitHub Copilot were degraded across all regions. Affected users did not receive inline code completions or Next Edit Suggestions for failed requests. Across combined code completion and Next Edit Suggestions requests, 34.2% failed on average, peaking at 51.6%. The incident was caused by an account-level configuration change that was incompatible with the custom models serving these features. Affected model backends across all regions entered a crash loop and rejected requests. We began reverting the configuration change at 00:36 UTC; error rates dropped below 1% by 01:05 UTC and service returned to normal across all regions by 01:15 UTC. Since the incident we have configured per-deployment controls so changes are validated and rolled out selectively by deployment. Nov 25, 01:05 UTC Update - We've applied a mitigation to fix the issues with Code Completion and Next Edit Suggestions. We are seeing improvements in telemetry and are monitoring for full recovery. Nov 25, 00:41 UTC Update - We are investigating reports of issues with Code Completions an...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Disruption with Code Completions and Next Edit Suggestions",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:2c5b95ac3be5ee8ef5bc2e01de24713f5033e5ca455e4e3948ad5acbeab7d697",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/07jlls0lbzmr",
+      "id": "github-status-history-github-5b7753384e8d",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-10T17:32:26Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/07jlls0lbzmr",
+      "summary": "Dec 10, 17:32 UTC Resolved - On December 10, 2026, between 17:04 and 17:17 UTC, some requests to GitHub.com and the GitHub API failed. During this time, nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS API requests and OAuth token requests failed. 5.8% of pull request API requests, 4.3% of GitHub Actions API requests and 0.2% of Issues requests returned errors. Overall, 1.7% of requests to GitHub.com returned errors. Git operations were not affected. An update to tools on our database servers was redeployed several times in a short period. Because of a specific difference in how our database servers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating system disks. On one database cluster in this region, each slowdown caused the proxy that manages its database connections to back up. At the same time, that proxy was handling many more new connections than usual. An internal service that provides Copilot settings had lost access to its cache and slowed down, so requests to GitHub.com that call it hit our request timeout, which restarts the worker process handling the requ...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Disruption with some GitHub services",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:819198aa4b760bf138511788e473a6d9c4fdb38bd230f7e8ada27207566057e1",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/m0wvf9pt3l0l",
+      "id": "github-status-history-github-5e305075fb56",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-26T00:43:01Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/m0wvf9pt3l0l",
+      "summary": "Nov 26, 00:43 UTC Resolved - On November 25, 2026, between 21:30 UTC and 00:28 UTC, Git Large File Storage (LFS) operations on github.com were degraded. During this time, an average of 2% of Git LFS requests failed, peaking at 4%. Many more requests initially failed but succeeded when Git LFS clients automatically retried them, which caused slower uploads and downloads for affected users. Other Git operations were not affected. This was due to a large volume of automated, unauthenticated traffic that overwhelmed the Git LFS servers in one of our regions, leaving them unable to respond to requests in time. We mitigated the incident by moving most Git LFS traffic from the affected region to other regions with more capacity. Error rates returned to normal by 00:28 UTC. We are working to limit the impact of high-volume unauthenticated traffic on Git LFS, and to add capacity in the affected region, to prevent similar disruptions in the future. Nov 26, 00:41 UTC Monitoring - The degradation has been mitigated. We are monitoring to ensure stability. Nov 26, 00:28 UTC Update - We've applied a mitigation to fix the issues in Git LFS. We are seeing improvements in telemetry and are monito...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "LFS degradation for some customers",
       "waf_pillars": [
         "operational-excellence",
         "reliability"
@@ -9966,6 +11521,38 @@
       "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
     },
     {
+      "change_type": "new",
+      "content_hash": "sha256:b28748cb34a99587831ad4ed7a80d7f3d2f93c5bc2a64bbb9a6a8c967b103356",
+      "content_type": "status",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
+      "id": "github-status-history-github-6ae8bd15884a",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-01T20:27:42Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
+      "summary": "Dec 1, 20:27 UTC Resolved - On November 30, 2026, between 20:15 UTC and December 1, 2026 at 18:40 UTC, some downloads of release assets from github.com failed intermittently. Affected requests were redirected to a download link that had already expired, and the client received an error instead of the file. The issue appeared to affect unauthenticated downloads, including automated tools and CI workflows that fetch release assets. Because the failures were intermittent, some retries succeeded. We believe the failures are linked to a configuration change in our caching layer that extended how long cached responses could be reused. This change appears to have allowed some cached redirects to outlive the short-lived download links they contained. We reverted the change at 18:29 UTC on December 1, and error levels returned to normal by 18:40 UTC. To prevent a recurrence, we are working to make sure cached redirects cannot outlive the download links they contain, to add monitoring for expired download links, and to improve how customer reports of download failures reach our engineering teams. Dec 1, 19:38 UTC Monitoring - The degradation has been mitigated. We are monitoring to ensure...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Intermittent Issues with Release Downloads",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
       "change_type": "incident",
       "content_hash": "sha256:5f4782dab27ac4665f933377c6b33eb246fa73e44d3ca6f7fa0ea23c63c5f5d7",
       "content_type": "status",
@@ -10027,6 +11614,40 @@
       "supporting_urls": [],
       "technology": "github",
       "title": "Incident with Webhooks",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:22cbb382d7d4d694418f6ae24acff7031856c9ed3d23de7281354e77d96a9e34",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
+      "id": "github-status-history-github-71949fe4a1f6",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-10T16:00:00Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
+      "summary": "Dec 10, 16:00 UTC Resolved - Between 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs. A detailed root cause analysis will be shared as soon as it is available.",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Incident with Multiple GitHub Services",
       "waf_pillars": [
         "operational-excellence",
         "reliability"
@@ -10409,6 +12030,40 @@
     },
     {
       "change_type": "incident",
+      "content_hash": "sha256:0905ab0bd58df19dbaa61ebdfd22f1d2ec5dcbaafb311fedf532d11efbfcdba8",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+      "id": "github-status-history-github-8afab3b83ccc",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-02T20:51:24Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+      "summary": "Dec 2, 20:51 UTC Resolved - On December 2, 2026, starting around 16:00 UTC, GitHub Actions workflows were delayed or did not start. Webhook delivery, notifications, search updates, code scanning results, and Projects automations were also delayed. Actions recovered by 19:42 UTC, and notification delivery recovered shortly after 23:00 UTC. Some push and pull request events expired before Actions could process them and could not be replayed. If an expected workflow never started, you\u2019ll need to trigger it again. Connections to an internal service that helps manage database load failed. Automatic retries added load, and background jobs backed up. The incident was mitigated by limiting inbound connections to the service, scaling up underlying infrastructure, and slowing or pausing background jobs to help the system catch up. The contributing factor to this incident was a combination of under provisioned infrastructure and aggressive retries policies that combined saturated the system. To prevent reoccurrence, we\u2019re adopting more resilient retry mechanisms, improving monitoring to detect this pattern sooner, and improving self-healing capabilities in the platform. Dec 2, 20:31 UTC Up...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Incident with Webhooks and Actions",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
       "content_hash": "sha256:9a87ce2da276b1575827351fe742d2f523b71e91168ba0562a990cd0e30c895e",
       "content_type": "status",
       "csa_outcomes": [
@@ -10432,6 +12087,74 @@
       "source_tier": 1,
       "source_url": "https://www.githubstatus.com/incidents/bk7zgdcq7s9t",
       "summary": "Sep 15, 20:00 UTC Resolved - On September 15, 2026 between 15:30 and 20:00 UTC, some Copilot code reviews on pull requests failed to complete. The cause was increased latency in an internal caching service that GitHub Copilot Code Review relies on to coordinate its review jobs. This caused a timeout in lock acquisition, which interrupted the job. We reverted the change to the internal caching service and restored normal operation by 20:00 UTC. We sincerely apologize for the disruption. Sep 15, 19:48 UTC Monitoring - The degradation has been mitigated. We are monitoring to ensure stability. Sep 15, 19:11 UTC Investigating - We are investigating reports of impacted performance for some GitHub services.",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Disruption with some GitHub services",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:85b27d943c4f97329018ee207263a309370c119c012b3c37b5151b778027adfd",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
+      "id": "github-status-history-github-90f15e7221fc",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-01T23:12:41Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
+      "summary": "Dec 1, 23:12 UTC Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. Dec 1, 23:12 UTC Update - The issue causing increased latency for GitHub notifications has been resolved, and service has returned to normal. Dec 1, 22:51 UTC Update - We identified the source of increased GitHub notifications latency and are implementing a mitigation. We will provide another update as more progress is available. Dec 1, 22:07 UTC Update - We\u2019re continuing to investigate increased latency affecting GitHub notifications. Updates will be provided as we learn more. Dec 1, 21:30 UTC Update - We\u2019re investigating increased latency affecting GitHub notifications. We\u2019ll share updates as we learn more. Dec 1, 21:27 UTC Investigating - We are investigating reports of impacted performance for some GitHub services.",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Increased latency for GitHub notifications",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:8c23af3fd1bdfc94721e7cd2bad7014a8e421f84522516fcf1919d06960db710",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/4vb3myg6142y",
+      "id": "github-status-history-github-91f7f85a477e",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-02T12:53:24Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/4vb3myg6142y",
+      "summary": "Dec 2, 12:53 UTC Resolved - On December 2, 2026, between approximately 12:18 and 12:36 UTC, the Copilot service was degraded for the MAI Code 2 model because of an upstream provider failure. During this period, an average of 47% of MAI Code 2 requests failed, with a peak of about 67%. No other models were affected. The issue resolved without intervention as the provider infrastructure recovered. We are working with the provider to identify the cause and to make the service more resilient to similar incidents. Dec 2, 12:53 UTC Monitoring - Copilot AI Model Providers is operating normally. Dec 2, 12:46 UTC Investigating - Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate. Dec 2, 12:40 UTC Monitoring - We are investigating elevated error rates affecting requests to the MAI-Code-2 model. Some users may experience failed requests or temporary service unavailability. Our engineering team is actively investigating the issue and working to restore normal service. We will provide updates as more information becomes available. Dec 2, 12:37 UTC Investigating - We are investigating reports of impacted performance for some GitHub services.",
       "supporting_urls": [],
       "technology": "github",
       "title": "Disruption with some GitHub services",
@@ -10503,6 +12226,74 @@
       "supporting_urls": [],
       "technology": "github",
       "title": "Incident with Copilot",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:1c808633744f1a62323c7beb4069ec8566c76eee8e7492f5ca4fc3a541deca0f",
+      "content_type": "status",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
+      "id": "github-status-history-github-989a9f966c70",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-01T16:59:04Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
+      "summary": "Dec 1, 16:59 UTC Resolved - On December 1, 2026, between approximately 14:00 UTC and 16:50 UTC, some users intermittently experienced errors when accessing or using Copilot Connectors (public preview). A failure in GitHub\u2019s request-routing infrastructure prevented some requests from reaching Copilot Connectors. Service recovered as the underlying infrastructure degradation was mitigated. We are working to improve our end-to-end monitoring to detect similar routing failures sooner. Dec 1, 16:55 UTC Monitoring - The degradation has been mitigated. We are monitoring to ensure stability. Dec 1, 16:32 UTC Update - Users may experience errors when using Copilot Connectors (in public preview). We are investigating issues with an upstream provider and exploring paths to mitigation. Dec 1, 16:18 UTC Investigating - We are investigating reports of impacted performance for some GitHub services.",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Temporary degradation of Copilot Connectors (Preview)",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:b52914615e8fb3276d86f1c04ed56d8ae4f981c17c6eb99dbb292edb6b852ce3",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/189rrqcfhc75",
+      "id": "github-status-history-github-9a63172d702c",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-25T12:03:55Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/189rrqcfhc75",
+      "summary": "Nov 25, 12:03 UTC Resolved - On November 25, 2026, from 11:34 to 11:54 UTC, GitHub Copilot users experienced increased errors when using MAI Code 2. On average, 15.6% of requests failed, with a peak of 33.3%. Errors returned to normal by 11:55 UTC. Other models were not affected. Similar MAI Code 2 error spikes occurred at 08:41\u201309:05, 12:29\u201312:39, and 15:49\u201316:09 UTC. These were separate periods and are not included in the incident figures above. Bursts of anomalous traffic sent prompts that couldn't use cached data, overloading available processing capacity and causing requests to fail. Since this incident, we've added guardrails to handle anomalous usage, increased capacity, and adjusted capacity planning to leave more headroom. We're also adding alerts so we can catch this kind of overload sooner. Nov 25, 11:58 UTC Update - We are experiencing degraded availability for the MAI Code 2 model in Copilot products and IDE surfaces. This is due to an issue with an upstream model provider. While we work with them to resolve the issue, we recommend choosing another model or selecting 'Auto' to continue using Copilot. Nov 25, 11:58 UTC Investigating - We are investigating reports of...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "MAI Code 2 Degredation",
       "waf_pillars": [
         "operational-excellence",
         "reliability"
@@ -10953,6 +12744,40 @@
     },
     {
       "change_type": "incident",
+      "content_hash": "sha256:c9650404dec903f7dff3b02c9d0bbcded9d5b887bacb1d58374756ace27858c7",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+      "id": "github-status-history-github-b6e210cf29b1",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-29T03:48:17Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+      "summary": "Nov 29, 03:48 UTC Resolved - On November 29, 2026, between 03:01 UTC and 03:32 UTC, GitHub Actions was degraded. During this time, 5% of workflow runs failed to start within 5 minutes and 2% of workflow runs failed with an infrastructure error. A node within one of our Redis clusters responsible for orchestrating workflow runs became unresponsive, causing failures to in-flight workflow runs. Recovery began after failing over the node, which allowed workflow runs to resume around 3:32 UTC. We are working with our service provider to investigate what caused this node to become unresponsive and identify how to prevent this failure scenario from reoccurring. We are working on long term improvements to move data required for in-flight workflow runs to more durable storage to improve our resiliency and speed to failover when a cache node becomes unavailable. Nov 29, 03:42 UTC Monitoring - The degradation affecting Actions has been mitigated. We are monitoring to ensure stability. Nov 29, 03:24 UTC Update - We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate. Nov 29, 03:22 UTC Investigating -...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Incident with Actions",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
       "content_hash": "sha256:468cd5f9e340276c2469ab87b04c1c4f783c34da6b17702ed895bffbb84a594c",
       "content_type": "status",
       "csa_outcomes": [
@@ -11013,6 +12838,74 @@
       "supporting_urls": [],
       "technology": "github",
       "title": "Errors with the Fable 5 Model in Copilot",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:bca4a7f1cc9459575a615b52e9402e704e51402064456d6400628187c3bd600b",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
+      "id": "github-status-history-github-c6d3a7a02cba",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-10T19:00:35Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
+      "summary": "Dec 10, 19:00 UTC Resolved - On December 10, 2026, beginning at 16:50 UTC, some GitHub Copilot users could not see or select models normally available in their editors, Copilot CLI, and Copilot apps. A problem loading the settings that determine model availability caused Copilot to show incomplete model lists. Between 16:50 and 18:04 UTC, the Copilot API error rate averaged 0.62% and peaked at 1.75%. Copilot editors and apps depend on successful Copilot API calls to get their model list and failure to do so will result in retrieving an incomplete model list. We redirected affected traffic and changed how Copilot retrieves these settings, restoring the settings service by 18:04 UTC. Some editors and apps continued showing saved, incomplete model lists for up to 30 minutes afterward at 18:34 UTC because the Copilot API cached incomplete model lists. Restarting the affected editor or app helped models reappear sooner. We are changing how Copilot apps and editors refresh available models so missing models reappear sooner after service is restored. We are also exploring ways to keep the last successfully loaded model list available for longer, reducing disruption when settings are te...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Incident with Copilot",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:c9283f7491dfbd6801b3157fd6339c0ed858728c3fe631321f44762d2eee76c7",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
+      "id": "github-status-history-github-cc3972f3d199",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-25T16:52:16Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
+      "summary": "Nov 25, 16:52 UTC Resolved - On November 25, 2026, between 15:43 and 16:36 UTC, several GitHub services were degraded. Customers encountered errors or delays using Git operations over SSH, Issues, Pull Requests, Actions, Webhooks, and the GitHub API. Between 15:43 and 16:21 UTC, server errors averaged 3.92% of web application requests, peaking at 17.3%. API errors averaged 2.09% and peaked at 4.4% during that same interval. A brief database write stall caused requests to accumulate and overwhelmed a database connection proxy. The proxy remained saturated after the database resumed processing, causing requests to fail or time out. We paused background work to reduce load, then initiated a failover to another database primary at 16:19 UTC. This cleared the connection backlog, and services recovered progressively through 16:36 UTC. We have shortened database connection-wait timeouts and reduced connection retry limits to help prevent similar backlogs. We are also strengthening background-write throttling and improving incident response procedures to identify and mitigate similar issues more quickly. Nov 25, 16:48 UTC Update - The degradation has been mitigated. We are monitoring to...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Investigating degraded experiences across GitHub products",
       "waf_pillars": [
         "operational-excellence",
         "reliability"
@@ -11156,6 +13049,40 @@
       "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
     },
     {
+      "change_type": "incident",
+      "content_hash": "sha256:48f4968b37b9ddd173bf1244e815e96b53645aba316ab66ced1cc0d449577715",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/fz3np48rbd0h",
+      "id": "github-status-history-github-dd5a0e3599f7",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-02T23:06:36Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/fz3np48rbd0h",
+      "summary": "Dec 2, 23:06 UTC Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. Dec 2, 22:51 UTC Update - We are continuing to process the backlog and will provide another update within 30 minutes. Dec 2, 22:25 UTC Update - We are investigating delays in notification delivery. Some notifications, including email, web and mobile notifications, may arrive more than an hour late. We are working to process the backlog and will provide another update within 30 minutes. Dec 2, 22:24 UTC Investigating - We are investigating reports of impacted performance for some GitHub services.",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Disruption with some GitHub services",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
       "change_type": "updated",
       "content_hash": "sha256:c4c91d14ac0af0668db62ae3d9350f69e14a4cdc84343441fcd877a896b3515b",
       "content_type": "status",
@@ -11283,6 +13210,40 @@
       "supporting_urls": [],
       "technology": "github",
       "title": "Disruption with actions hosted runners",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:45bc5660b61081ad5d9098698eecba75f942d7420d4d635b72fa6eafcfb34a9f",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "id": "github-status-history-github-ed293eeb933c",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-07T20:09:21Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "summary": "Dec 7, 20:09 UTC Resolved - On December 7, 2026, from 19:11 to 19:59 UTC, GitHub Actions and GitHub Pages experienced degraded performance on github.com. Most new Actions workflow runs could not be queued until 19:33 UTC. Between 19:11 and 19:55 UTC, 13.82% of recorded workflow runs were delayed and 0.06% failed with infrastructure errors. GitHub Pages deployment volume fell by about 96% between 19:12 and 19:33 UTC, but existing sites remained available. A database routing component that Actions uses to create workflow runs stalled and left database transactions open. Each new workflow run writes to more than one database partition. As a result, a brief lock on one partition caused database connections across all partitions to fill up. Automatic retries kept those connections in use after the original problem cleared. We restored service by temporarily slowing the processing of incoming workflow events, then gradually increasing the rate as the backlog cleared. We\u2019ve since shortened database transaction timeouts and changed how Actions handles failed writes to reduce load during similar disruptions. Dec 7, 19:58 UTC Update - The issue affecting GitHub Actions and GitHub Pages on...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Disruption with GitHub Actions",
       "waf_pillars": [
         "operational-excellence",
         "reliability"
@@ -12058,8 +14019,134 @@
       "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
     },
     {
+      "change_type": "pricing",
+      "content_hash": "sha256:3637f5d6011776f98f776445e8a53211951b59efe5615a1ba3d6f514237bcc11",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "consumption",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "574535",
+      "id": "azure-updates-postgresql-574535",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-23T18:09:39Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure Database for PostgreSQL",
+        "Microsoft Ignite",
+        "Feature"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=574535",
+      "summary": "Enhanced Burstable tier (Basv2) builds on the existing burstable model with improved performance predictability and more efficient burst utilization, delivering a better cost-performance balance. Now you can run steady workloads more economically while au",
+      "supporting_urls": [],
+      "technology": "postgresql",
+      "title": "[In preview] Public Preview: Azure Database for PostgreSQL enhanced Burstable tier (Basv2)",
+      "waf_pillars": [
+        "cost-optimization",
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:90154856450ad6b58547b87dd9514e9f1c249a7c8c3e5fa9b79660329eb656bd",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "582185",
+      "id": "azure-updates-postgresql-582185",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-11-30T22:16:45Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure Database for PostgreSQL",
+        "Feature"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=582185",
+      "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
+      "supporting_urls": [],
+      "technology": "postgresql",
+      "title": "[In preview] Public Preview: PITR Immutability",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
       "change_type": "updated",
-      "content_hash": "sha256:8cb48525cd0419ffa002cf89999f5e09e317cada995ca0ce145f4ec4c03c79c2",
+      "content_hash": "sha256:0b614c79a432d1e77ae9a9daab5d8233c4dbaa69e910c9f6c4b935c11d3f4a47",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "582477",
+      "id": "azure-updates-postgresql-582477",
+      "lifecycle": "public-preview",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-09T18:13:23Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure Database for PostgreSQL",
+        "Feature"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=582477",
+      "summary": "We\u2019re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
+      "supporting_urls": [],
+      "technology": "postgresql",
+      "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "updated",
+      "content_hash": "sha256:afff960925e0f037a7d78602133cbe0ac12ee74f550b628638fe07e9de53d7b9",
       "content_type": "docs",
       "csa_outcomes": [
         "skilling"
@@ -12069,7 +14156,7 @@
       "external_id": "https://learn.microsoft.com/azure/postgresql/release-notes/release-notes",
       "id": "postgresql-release-notes-postgresql-4bea7406a2af",
       "lifecycle": "unknown",
-      "observed_at": "2026-10-02T09:53:07Z",
+      "observed_at": "2026-12-12T18:29:25Z",
       "published_at": null,
       "publisher": "Microsoft",
       "raw_categories": [
@@ -12082,7 +14169,7 @@
       "source_name": "Azure Database for PostgreSQL release notes",
       "source_tier": 1,
       "source_url": "https://learn.microsoft.com/azure/postgresql/release-notes/release-notes",
-      "summary": "This article highlights the latest updates and enhancements for Azure Database for PostgreSQL service, including new feature releases, supported engine versions, available extensions, and other important announcements. Release: September 2026 Preview PgBouncer client connections monitoring metric ( client connections total ) is now available. Discovery and monitoring for Azure Database for PostgreSQL flexible server in the Database Hub in Microsoft Fabric is now available. For more information, see Monitor an Azure Database for PostgreSQL flexible server in the Database Hub. Release: August 2026 General availability Support for latest minor versions 18.6, 17.11, 16.15, 15.19, and 14.24. ^$^ Pre upgrade validation checks to identify upgrade blocking problems before starting a major version upgrade. Release: July 2026 General availability Support for new PgBouncer in Azure Database for PostgreSQL 1.25.2. ^$^ Release: June 2026 General availability Support for latest minor versions 18.4, 17.10, 16.14, 15.18, and 14.23. ^$^ Microsoft Defender Cloud Security Posture Management (CSPM) assessments in Azure Database for PostgreSQL Support for view upcoming maintenance Support for view m...",
+      "summary": "This article highlights the latest updates and enhancements for Azure Database for PostgreSQL service, including new feature releases, supported engine versions, available extensions, and other important announcements. Release: December 2026 General availability Support for latest minor versions 18.7, 17.12, 16.16, 15.20, and 14.25. ^$^ Preview Support for PostgreSQL 19 in preview is now available in more regions. You can create new PostgreSQL 19 servers in Canada Central, East US, East US 2, and West Central US, in addition to East Asia. Enhanced Burstable compute tier (Basv2) is now available in preview for Azure Database for PostgreSQL Flexible Server. Basv2 introduces new compute configurations, including a 2 vCore option with 1 GiB of memory, providing a more cost effective option for workloads with low or variable CPU utilization. Release: November 2026 Preview Support for PostgreSQL 19 is now available in preview. At launch, PostgreSQL 19 was available only in the East Asia region. General availability Support for new PgBouncer in Azure Database for PostgreSQL 1.26.1. ^$^ The Azure Chaos Studio zone down scenario for Azure Database for PostgreSQL is now generally availabl...",
       "supporting_urls": [],
       "technology": "postgresql",
       "title": "Release notes - Azure Database for PostgreSQL flexible server",
@@ -12298,8 +14385,42 @@
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
     },
     {
+      "change_type": "new",
+      "content_hash": "sha256:40398eb50b30232f9a9441fd9009bc7a8804641c7329d9b59ae61187af8e52a1",
+      "content_type": "release-note",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "475723079",
+      "id": "qdk-releases-quantum-475723079",
+      "lifecycle": "unknown",
+      "observed_at": "2026-12-12T18:29:25Z",
+      "published_at": "2026-12-10T03:04:03Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "release"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Quantum Development Kit releases",
+      "source_tier": 2,
+      "source_url": "https://github.com/microsoft/qdk/releases/tag/v1.35.0",
+      "summary": "The 1.35 release of the QDK adds interactive quizzes and a quantum error correction course to QDK Learning. It also introduces earlier diagnostics for repeated qubits, along with improvements to circuit visualization, resource estimation, compiler performance, and simulator reliability. Interactive quizzes in QDK Learning The Chemistry QPE course now includes interactive quizzes. Learners can select one or more answers, check their choices, and get feedback directly in the notebook. Correct answers mark the quiz complete in the Learning tree, and selections and feedback are saved when reopening the notebook. To try the quizzes, open a new folder in VS Code. Select the Microsoft Quantum icon in the Activity Bar, then select Start learning . Open Ground State Molecular Energies with QPE in the Learning view, select a unit, then select a quiz within that unit. \u26a0\ufe0f Note: Existing workspace copies of the course are not updated automatically. Quantum error correction course in QDK Learning We've expanded QDK Learning with \"Develop and Test a QEC Protocol with QDK\", an 11 unit notebook course on quantum error correction, with course content developed by Adam Paetznick (@apaetz) and Matt...",
+      "supporting_urls": [],
+      "technology": "quantum",
+      "title": "v1.35.0",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
       "change_type": "updated",
-      "content_hash": "sha256:a775d321b55edead3a862b5291f03549d94d2dcdad0e762e148daddbe36f7144",
+      "content_hash": "sha256:4d0001c1606066ec956f94a0f5718b29fcb0e44ba1f643dd172d519cb372a56c",
       "content_type": "docs",
       "csa_outcomes": [
         "skilling"
@@ -12309,7 +14430,7 @@
       "external_id": "https://learn.microsoft.com/azure/quantum/release-notes",
       "id": "quantum-release-notes-quantum-e114cc8babb1",
       "lifecycle": "unknown",
-      "observed_at": "2026-07-21T11:30:00Z",
+      "observed_at": "2026-12-12T18:29:25Z",
       "published_at": null,
       "publisher": "Microsoft",
       "raw_categories": [
@@ -12322,7 +14443,7 @@
       "source_name": "QDK and Azure Quantum release notes",
       "source_tier": 1,
       "source_url": "https://learn.microsoft.com/azure/quantum/release-notes",
-      "summary": "The release notes outline updates to the Microsoft Quantum Development Kit (QDK) and the Azure Quantum service. For 'getting started' instructions, see Set up Azure Quantum. For instructions on how to update your QDK to the latest version, see Update the Microsoft Quantum Development Kit to the latest version. For the latest QDK and Azure Quantum release notes, see the GitHub qsharp repository. For the latest azure quantum Python package release notes, see the GitHub azure quantum python repository.",
+      "summary": "The release notes outline updates to the Microsoft Quantum Development Kit (QDK) and the Azure Quantum service. For setup and upgrade instructions, see How to install and update the QDK. For the latest QDK and Azure Quantum release notes, see the GitHub qsharp repository. For the latest azure quantum Python package release notes, see the GitHub azure quantum python repository.",
       "supporting_urls": [],
       "technology": "quantum",
       "title": "Release notes for the Microsoft Quantum Development Kit (QDK) and Azure Quantum",

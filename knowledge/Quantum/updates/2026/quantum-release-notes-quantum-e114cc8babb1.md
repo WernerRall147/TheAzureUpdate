@@ -10,7 +10,7 @@ source_name: QDK and Azure Quantum release notes
 source_url: https://learn.microsoft.com/azure/quantum/release-notes
 source_tier: 1
 published_at: null
-observed_at: '2026-07-21T11:30:00Z'
+observed_at: '2026-12-12T18:29:25Z'
 effective_at: null
 publisher: Microsoft
 customer_impact: low
@@ -25,14 +25,14 @@ external_id: https://learn.microsoft.com/azure/quantum/release-notes
 raw_categories:
 - documentation
 supporting_urls: []
-content_hash: sha256:a775d321b55edead3a862b5291f03549d94d2dcdad0e762e148daddbe36f7144
+content_hash: sha256:4d0001c1606066ec956f94a0f5718b29fcb0e44ba1f643dd172d519cb372a56c
 ---
 
 # Release notes for the Microsoft Quantum Development Kit (QDK) and Azure Quantum
 
 ## What Changed
 
-The release notes outline updates to the Microsoft Quantum Development Kit (QDK) and the Azure Quantum service. For 'getting started' instructions, see Set up Azure Quantum. For instructions on how to update your QDK to the latest version, see Update the Microsoft Quantum Development Kit to the latest version. For the latest QDK and Azure Quantum release notes, see the GitHub qsharp repository. For the latest azure quantum Python package release notes, see the GitHub azure quantum python repository.
+The release notes outline updates to the Microsoft Quantum Development Kit (QDK) and the Azure Quantum service. For setup and upgrade instructions, see How to install and update the QDK. For the latest QDK and Azure Quantum release notes, see the GitHub qsharp repository. For the latest azure quantum Python package release notes, see the GitHub azure quantum python repository.
 
 ## Why It Matters to a CSA
 
@@ -52,4 +52,4 @@ Review substantive page changes and update human-authored guidance when needed.
 
 ## Review
 
-State: `machine-draft`. Observed: `2026-07-21T11:30:00Z`.
+State: `machine-draft`. Observed: `2026-12-12T18:29:25Z`.
