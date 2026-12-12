@@ -2,9 +2,9 @@
   "sources": {
     "agent-framework-releases": {
       "error": null,
-      "etag": "W/\"5ecd8313abf78cb15edc273a9709bcd62502fbe96e0c2597d0823fd3ac3b764a\"",
-      "item_count": 4,
-      "last_content_change": "2026-10-04T09:54:21Z",
+      "etag": "W/\"0f60ec7126b803876c1e2393247b0b9dda71bc87cb04e9ae95c3f06a169ab37b\"",
+      "item_count": 2,
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_modified": null,
       "name": "Microsoft Agent Framework releases",
       "status": "healthy"
@@ -19,8 +19,8 @@
     },
     "aks-releases": {
       "error": null,
-      "etag": "W/\"08ac6aa31eebe61e99512661a140c2c7f0ec868ecb3d8e9e3c7323ec1cb5a1ac\"",
-      "item_count": 1,
+      "etag": "W/\"45fdc99de293d944987bcbfc8e35347b1a39786d3f88e683df5590c8eded915b\"",
+      "item_count": 0,
       "last_content_change": "2026-10-02T09:53:07Z",
       "last_modified": null,
       "name": "Azure Kubernetes Service releases",
@@ -28,7 +28,7 @@
     },
     "apim-releases": {
       "error": null,
-      "etag": "W/\"35061331555a9f5a9bd4ec4827ab4fe8caabc11453205a508c5a6ac562f359d1\"",
+      "etag": "W/\"b4333b5b92f49e430423c53d5a362f6ad3fafd350624bbfbeba4973344eeac25\"",
       "item_count": 0,
       "last_content_change": "none",
       "last_modified": null,
@@ -45,7 +45,7 @@
     },
     "app-service-announcements": {
       "error": null,
-      "etag": "\"e2e25a06390c4a219a81ebe0502f68b79a8f32b65901bb440a9424ed0543b87a\"",
+      "etag": "\"3a92287c94b4d3c9645d9ae50111d8e14295280061b1a8ab767defa91cc8e8f1\"",
       "item_count": 0,
       "last_content_change": "none",
       "last_modified": null,
@@ -54,10 +54,10 @@
     },
     "app-service-blog": {
       "error": null,
-      "etag": "W/\"6ac2e9b4-15f76\"",
-      "item_count": 3,
-      "last_content_change": "2026-10-02T09:53:07Z",
-      "last_modified": "Mon, 05 Oct 2026 00:05:08 GMT",
+      "etag": "W/\"6b1c99c4-13e1b\"",
+      "item_count": 6,
+      "last_content_change": "2026-12-12T18:29:25Z",
+      "last_modified": "Sat, 12 Dec 2026 00:48:04 GMT",
       "name": "Azure App Service product team blog",
       "status": "healthy"
     },
@@ -71,8 +71,8 @@
     },
     "azure-quantum-python-releases": {
       "error": null,
-      "etag": "W/\"768b62d2bda6c46554972db3c066cfcb61ef2bb10ba184d29bab390a00403bcc\"",
-      "item_count": 1,
+      "etag": "W/\"2b5a1cbb959aa67f601fad52e56e674b5e70d3086908ede5f2f41e04e88fa7e1\"",
+      "item_count": 0,
       "last_content_change": "2026-10-02T09:53:07Z",
       "last_modified": null,
       "name": "Azure Quantum Python SDK releases",
@@ -80,17 +80,17 @@
     },
     "azure-sql-blog": {
       "error": null,
-      "etag": "W/\"a60eca50dbd002f690d061155b9ed15f\"",
-      "item_count": 9,
-      "last_content_change": "2026-10-02T09:53:07Z",
-      "last_modified": "Fri, 02 Oct 2026 01:10:55 GMT",
+      "etag": "W/\"fce488985bda066833667507126c1be2\"",
+      "item_count": 2,
+      "last_content_change": "2026-12-12T18:29:25Z",
+      "last_modified": "Fri, 11 Dec 2026 17:34:00 GMT",
       "name": "Azure SQL engineering blog",
       "status": "healthy"
     },
     "azure-sql-whats-new": {
       "error": null,
       "item_count": 1,
-      "last_content_change": "2026-10-02T09:53:07Z",
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_error_at": "2026-07-21T10:45:00Z",
       "name": "Azure SQL Database what's new",
       "status": "healthy"
@@ -98,34 +98,34 @@
     "azure-updates": {
       "error": null,
       "etag": null,
-      "item_count": 25,
-      "last_content_change": "2026-10-04T09:54:21Z",
+      "item_count": 24,
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_modified": null,
       "name": "Microsoft Azure Updates",
       "status": "healthy"
     },
     "cosmos-db-blog": {
       "error": null,
-      "etag": "W/\"512e92861f8c34c3f2712233f1705d61\"",
-      "item_count": 9,
-      "last_content_change": "2026-10-04T09:54:21Z",
-      "last_modified": "Fri, 02 Oct 2026 16:31:25 GMT",
+      "etag": "W/\"fce488985bda066833667507126c1be2\"",
+      "item_count": 2,
+      "last_content_change": "2026-12-12T18:29:25Z",
+      "last_modified": "Fri, 11 Dec 2026 17:34:00 GMT",
       "name": "Azure Cosmos DB engineering blog",
       "status": "healthy"
     },
     "cosmos-db-documentation": {
       "error": null,
       "item_count": 1,
-      "last_content_change": "2026-07-21T11:30:00Z",
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_error_at": "2026-07-21T10:45:00Z",
       "name": "Azure Cosmos DB documentation",
       "status": "healthy"
     },
     "cosmos-dotnet-releases": {
       "error": null,
-      "etag": "W/\"f2a1eccb996e6d687654f22264d96952057aec1f934fba4e46fdf65efdb94eb8\"",
-      "item_count": 4,
-      "last_content_change": "2026-10-02T09:53:07Z",
+      "etag": "W/\"29c9db432031a3e3452e7abdd6a5417d78eac8d3d1723b73aacc92ec276b4513\"",
+      "item_count": 2,
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_modified": null,
       "name": "Azure Cosmos DB .NET SDK releases",
       "status": "healthy"
@@ -139,17 +139,18 @@
       "status": "healthy"
     },
     "github-changelog": {
-      "error": null,
+      "error": "FetchError: failed to fetch https://github.blog/changelog/feed/: refusing non-allowlisted URL: https://blog.github.com/changelog/feed/",
       "etag": "W/\"6b8e6a177b704b06b2fff2a652d96637\"",
       "item_count": 10,
       "last_content_change": "2026-10-04T09:54:21Z",
+      "last_error_at": "2026-12-12T18:29:25Z",
       "last_modified": "Fri, 02 Oct 2026 22:18:59 GMT",
       "name": "GitHub Changelog",
-      "status": "healthy"
+      "status": "error"
     },
     "github-status-current": {
       "error": null,
-      "etag": "W/\"f2d2c37ebb93da0dcdefbaad3d671cff\"",
+      "etag": "W/\"3d478aa1a7cc2c620c91d1b07931f6c0\"",
       "item_count": 0,
       "last_content_change": "none",
       "last_modified": null,
@@ -158,9 +159,9 @@
     },
     "github-status-history": {
       "error": null,
-      "etag": "W/\"98950b1c03fbe417215dd7806bcf1861\"",
-      "item_count": 12,
-      "last_content_change": "2026-10-02T09:53:07Z",
+      "etag": "W/\"a8cbe76d83080a24c290283427d12040\"",
+      "item_count": 18,
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_modified": null,
       "name": "GitHub incident history",
       "status": "healthy"
@@ -168,16 +169,16 @@
     "postgresql-release-notes": {
       "error": null,
       "item_count": 1,
-      "last_content_change": "2026-10-02T09:53:07Z",
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_error_at": "2026-07-21T10:45:00Z",
       "name": "Azure Database for PostgreSQL release notes",
       "status": "healthy"
     },
     "qdk-releases": {
       "error": null,
-      "etag": "W/\"93d7ff6fffa64cde461deb39ded877c8b19020c7582aa3ce916193fc9c4d641a\"",
-      "item_count": 0,
-      "last_content_change": "2026-09-21T09:04:42Z",
+      "etag": "W/\"4696a1348e805411dfd76484a75dc4c09a2962e6c58694ada18fc9bc423cba0e\"",
+      "item_count": 1,
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_modified": null,
       "name": "Microsoft Quantum Development Kit releases",
       "status": "healthy"
@@ -185,7 +186,7 @@
     "quantum-release-notes": {
       "error": null,
       "item_count": 1,
-      "last_content_change": "2026-07-21T11:30:00Z",
+      "last_content_change": "2026-12-12T18:29:25Z",
       "last_error_at": "2026-07-21T10:45:00Z",
       "name": "QDK and Azure Quantum release notes",
       "status": "healthy"
