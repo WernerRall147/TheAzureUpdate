@@ -13,14 +13,14 @@ This repository combines source-grounded evidence with reviewable daily website 
 
 | Technology | Collected items |
 | --- | ---: |
-| [Microsoft Foundry](../knowledge/AI%20Foundry/README.md) | 44 |
-| [GitHub and GitHub Copilot](../knowledge/GitHub/README.md) | 159 |
-| [Quantum Computing and Azure Quantum](../knowledge/Quantum/README.md) | 7 |
+| [Microsoft Foundry](../knowledge/AI%20Foundry/README.md) | 48 |
+| [GitHub and GitHub Copilot](../knowledge/GitHub/README.md) | 176 |
+| [Quantum Computing and Azure Quantum](../knowledge/Quantum/README.md) | 9 |
 | [Azure API Management](../knowledge/APIM/README.md) | 2 |
 | [Azure Kubernetes Service](../knowledge/AKS/README.md) | 18 |
-| [Azure App Service](../knowledge/App%20Service/README.md) | 13 |
-| [Azure Cosmos DB](../knowledge/Azure%20Cosmos%20DB/README.md) | 29 |
-| [Azure Database for PostgreSQL](../knowledge/Azure%20Database%20for%20PostgreSQL/README.md) | 14 |
-| [Azure SQL Database](../knowledge/Azure%20SQL%20Databases/README.md) | 47 |
+| [Azure App Service](../knowledge/App%20Service/README.md) | 24 |
+| [Azure Cosmos DB](../knowledge/Azure%20Cosmos%20DB/README.md) | 33 |
+| [Azure Database for PostgreSQL](../knowledge/Azure%20Database%20for%20PostgreSQL/README.md) | 18 |
+| [Azure SQL Database](../knowledge/Azure%20SQL%20Databases/README.md) | 52 |
 
 Generated content is marked and should be changed through the source registry or automation code. Unmarked files remain human-owned.
