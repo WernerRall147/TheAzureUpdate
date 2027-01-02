@@ -893,6 +893,77 @@
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
     },
     {
+      "change_type": "new",
+      "content_hash": "sha256:2e5b83983390a7c1d1357f6747147ff204c1b1b6badb870e9f5b2cd23168e6d9",
+      "content_type": "release-note",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "483780446",
+      "id": "agent-framework-releases-ai-foundry-483780446",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-15T19:38:35Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "release"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Agent Framework releases",
+      "source_tier": 2,
+      "source_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0",
+      "summary": "Added agent framework foundry , agent framework foundry hosting a2a : Use FoundryToolbox without installing a protocol host. Install the optional A2A package to serve agents and workflows over A2A ( 10759). agent framework openai : Preserve native file search and web search history for replay with the Responses API ( 10260). Stateless replay now rejects search history that lacks its associated encrypted reasoning instead of silently dropping the call. Preserve Content.protected data , use service side continuation, or omit the complete reasoning and tool call group. Changed agent framework , agent framework core , agent framework foundry hosting , agent framework foundry hosting responses , agent framework foundry hosting invocations : [BREAKING] Split the Foundry hosting release candidate into shared infrastructure and protocol specific hosts. The meta package installs the Responses and Invocations packages; applications that depend directly on shared hosting must install their protocol package. Import hosts from agent framework.foundry . Before upgrading, follow the hosting migration guide for host construction, request options, and outstanding approvals ( 10260, 10759). agent...",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "python-1.28.0",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "pricing",
+      "content_hash": "sha256:f7fc7e7177bf55aadfd28b1a6877c2d0cc93213017e013bad067e51eace4c6cc",
+      "content_type": "release-note",
+      "csa_outcomes": [
+        "consumption",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "488085709",
+      "id": "agent-framework-releases-ai-foundry-488085709",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-18T15:29:55Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "release"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Agent Framework releases",
+      "source_tier": 2,
+      "source_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0",
+      "summary": "Added agent framework core : Set token, cost, and time budgets on AgentLoopMiddleware . Use loop signals to direct autonomous runs and communicate when they should stop ( 10823, 10817). agent framework core : Include MCP server identity on tool and prompt telemetry spans ( 10783). agent framework tools : Emit structured logs for shell execution ( 10800). samples : Demonstrate autonomous loop budgets and signals ( 10823, 10817). Changed agent framework : Pin the standard install to Core 1.29.0 and include the updated integration cohort. agent framework ag ui : Stop including executor input and completion data in executor ACTIVITY SNAPSHOT events. Use workflow output or intermediate output events for results instead of reading content.data from activity events ( 10794). agent framework claude : Send prompt text verbatim by default and require Claude Agent SDK 0.2.158 or later ( 10797). tests : Verify that Redis context index schema checks reuse the active client, whether the provider creates the index or receives it from the caller ( 9063). Fixed agent framework core , agent framework openai , agent framework foundry hosting responses : Keep streamed text and reasoning summary par...",
+      "supporting_urls": [],
+      "technology": "ai-foundry",
+      "title": "python-1.29.0",
+      "waf_pillars": [
+        "cost-optimization",
+        "operational-excellence"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
       "change_type": "updated",
       "content_hash": "sha256:46e6fa7b62e331e6a9ae6727be9b383955036b71374f92e7cf741b2b46b263d3",
       "content_type": "update",
@@ -2464,6 +2535,39 @@
     },
     {
       "change_type": "updated",
+      "content_hash": "sha256:9f6667321e67b1b31a3d9c9af9038abb3b479e5fefeb840a7571c8109f712f3e",
+      "content_type": "update",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/16/code-deployment-rollback",
+      "id": "app-service-blog-app-service-231a1bbee1cf",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-16T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/16/code-deployment-rollback.html",
+      "summary": "You push a change, the deployment succeeds, and a few minutes later your app is broken. Maybe a dependency moved, maybe a config file went missing from the package, maybe it\u2019s just a bug. Whatever the cause, the first thing you want is your working app back. Debugging can wait.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "Roll back a bad deployment in one click on Azure App Service for Linux",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "updated",
       "content_hash": "sha256:108cc06644be1833d6679bf2d4160dbe2469433e23b7c1ae996c1392cd248953",
       "content_type": "update",
       "csa_outcomes": [
@@ -2533,6 +2637,43 @@
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
     },
     {
+      "change_type": "security",
+      "content_hash": "sha256:73afa34e4dd85b69757d715a3fbeb7d7869f7391a99f65d3c3842ac32de47a27",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/18/latest-iis-security-updates-for-azure-app-service-windows",
+      "id": "app-service-blog-app-service-467a357081e3",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        ""
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/18/latest-iis-security-updates-for-azure-app-service-windows.html",
+      "summary": "Update (18 December 2026): Azure App Service for Windows is fully patched for CVE-2026-145705. Restart your apps so they run with the updated components.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "CVE-2026-145705: Windows HTTP.sys security update for Azure App Service",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
+    },
+    {
       "change_type": "updated",
       "content_hash": "sha256:94313159b57890e7d056021953ff357b9c38a8eee0f92af30a799a3369cd0186",
       "content_type": "update",
@@ -2566,6 +2707,43 @@
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
     },
     {
+      "change_type": "security",
+      "content_hash": "sha256:dfa52f6762a44e79ca1755afc01eba559bd0881d84cd345eeb1d58ce8309ca81",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/17/php-security-release-wordpress-app-service",
+      "id": "app-service-blog-app-service-8eb107f128d0",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-17T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        ""
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/17/php-security-release-wordpress-app-service.html",
+      "summary": "Update (17 December 2026): We are rolling out updated WordPress on App Service images with the patched PHP versions. We will update this post as the rollout progresses.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "Critical PHP Security Release (17 December 2026): Updates for WordPress on Azure App Service",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
+    },
+    {
       "change_type": "new",
       "content_hash": "sha256:f8509180222b578f77274f6df23f54a2fd998994f879894d8156cc145a47a28d",
       "content_type": "update",
@@ -2597,6 +2775,43 @@
         "performance-efficiency"
       ],
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "security",
+      "content_hash": "sha256:7c91d479ea46d6133380e6d19fe3f365714e67f4552e270f879bc8c9169b58ac",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/17/php-security-release-app-service-linux",
+      "id": "app-service-blog-app-service-ac2f34da1bca",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-17T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        ""
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/17/php-security-release-app-service-linux.html",
+      "summary": "Update (21 December 2026): The rollout of updated built-in PHP images for Azure App Service on Linux is complete.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "Critical PHP Security Release (17 December 2026): Updates for Azure App Service on Linux",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
     },
     {
       "change_type": "updated",
@@ -2731,6 +2946,115 @@
         "performance-efficiency"
       ],
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "security",
+      "content_hash": "sha256:8d57eda47b9e1f00d37ba2483fa0d93a99b260e8580abc7b9a858f8ddfdbfeed",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-linux",
+      "id": "app-service-blog-app-service-e1f358a16f10",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        ""
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-linux.html",
+      "summary": "Update (December 21, 2026): The rollout of the updated built-in Node.js 26 image for Azure App Service on Linux is complete.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "Critical Node.js 26 Security Update (December 18, 2026) for Azure App Service on Linux",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
+    },
+    {
+      "change_type": "security",
+      "content_hash": "sha256:e149d6eddc40685b93169406d0ffdd3431d63279c4d1aa465bd283857b95f70e",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-windows",
+      "id": "app-service-blog-app-service-e55503b1786d",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-18T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        ""
+      ],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-windows.html",
+      "summary": "Update (December 18, 2026): An update of the built-in Node.js 26 runtime on Azure App Service for Windows is currently rolling out. We will update this post when it\u2019s complete.",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "Critical Node.js 26 Security Update (December 18, 2026) for Azure App Service on Windows",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
+    },
+    {
+      "change_type": "security",
+      "content_hash": "sha256:fbff74906699573aa6c636119b83e8e7a686302cd2e4ef7f71ab864fa33dcd8c",
+      "content_type": "security",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "high",
+      "effective_at": null,
+      "external_id": "https://azure.github.io/AppService/2026/12/21/secure-build-python",
+      "id": "app-service-blog-app-service-f8c0b8c3fdc2",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-21T00:00:00Z",
+      "publisher": "Microsoft",
+      "raw_categories": [],
+      "recommended_action": "Validate exposure, supported mitigations, and the customer's remediation owner.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure App Service product team blog",
+      "source_tier": 2,
+      "source_url": "https://azure.github.io/AppService/2026/12/21/secure-build-python.html",
+      "summary": "A typical Python app depends on dozens of open-source packages. Each one is a small bet that nobody has found a serious bug in it yet. When someone does, a CVE gets published, and the question becomes: is the version I deployed affected?",
+      "supporting_urls": [],
+      "technology": "app-service",
+      "title": "Find vulnerable Python packages in your app with Secure Build",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency",
+        "security"
+      ],
+      "why_it_matters": "This may change the workload security posture or required controls."
     },
     {
       "change_type": "updated",
@@ -2891,6 +3215,44 @@
         "performance-efficiency"
       ],
       "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "pricing",
+      "content_hash": "sha256:96f743a9d5195ab0f641846d602e4407c66a78725a7e580afec39ddb9c209225",
+      "content_type": "update",
+      "csa_outcomes": [
+        "consumption",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://devblogs.microsoft.com/azure-sql/?p=8052",
+      "id": "azure-sql-blog-azure-sql-0222f0c0888e",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-17T18:53:03Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Azure SQL"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure SQL engineering blog",
+      "source_tier": 2,
+      "source_url": "https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/",
+      "summary": "In November 2023, we announced lower, simplified pricing for Azure SQL Database Hyperscale. As part of that change, Hyperscale single databases with provisioned compute created before December 15, 2023 kept their legacy rates for up to three years. That period ended on December 14, 2026. As of December 15, 2026, these databases are billed on [\u2026]",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "Hyperscale legacy pricing has ended: all provisioned databases now use current pricing",
+      "waf_pillars": [
+        "cost-optimization",
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
     },
     {
       "change_type": "updated",
@@ -3729,6 +4091,41 @@
     },
     {
       "change_type": "updated",
+      "content_hash": "sha256:14a86f45a4b271e848510f3dd134f37d9845e0cb299c5b8ab9bd1fae1aabf7f8",
+      "content_type": "update",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "https://devblogs.microsoft.com/azure-sql/?p=8051",
+      "id": "azure-sql-blog-azure-sql-cb7d4143aa5e",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-18T21:28:36Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Azure SQL"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure SQL engineering blog",
+      "source_tier": 2,
+      "source_url": "https://devblogs.microsoft.com/azure-sql/tsql-singularize/",
+      "summary": "I wanted database in a job description to match databases on a r\u00e9sum\u00e9. That one little s led to a 160-line T-SQL function and a few surprises about English.",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "Making Plural Words Singular in T-SQL",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "updated",
       "content_hash": "sha256:e8f0f2663dcadd6c743a151c238a784b3af2dca6abaeaeb66eefea91f75e75e4",
       "content_type": "update",
       "csa_outcomes": [
@@ -4093,7 +4490,7 @@
     },
     {
       "change_type": "updated",
-      "content_hash": "sha256:615ca33a7d81789fb20edc0b90470faf412c249a0f39efd1922caea3fb7e26d2",
+      "content_hash": "sha256:0e5fc20d88d73c80fa925cb5cea5589ff8cb3dbc4910ec9b2684e2a9d03c0c1c",
       "content_type": "docs",
       "csa_outcomes": [
         "skilling"
@@ -4103,7 +4500,7 @@
       "external_id": "https://learn.microsoft.com/azure/azure-sql/database/doc-changes-updates-release-notes-whats-new?view=azuresql",
       "id": "azure-sql-whats-new-azure-sql-8999052287d7",
       "lifecycle": "unknown",
-      "observed_at": "2026-10-02T09:53:07Z",
+      "observed_at": "2027-01-02T10:33:55Z",
       "published_at": null,
       "publisher": "Microsoft",
       "raw_categories": [
@@ -4116,7 +4513,7 @@
       "source_name": "Azure SQL Database what's new",
       "source_tier": 1,
       "source_url": "https://learn.microsoft.com/azure/azure-sql/database/doc-changes-updates-release-notes-whats-new?view=azuresql",
-      "summary": "Applies to: Azure SQL Database Azure SQL Database Azure SQL Managed Instance SQL Server on Azure VMs This article summarizes the documentation changes associated with new features and improvements in the recent releases of Azure SQL Database. For more information about Azure SQL Database, see What is Azure SQL Database? Tip Deploy Azure SQL Database for free, for the life of your Azure subscription. This free offer provides up to ten free General Purpose databases, each with 100,000 vCore seconds of compute, every month. For more announcements, discussion, and community content, see the Azure SQL Database blog. Preview The following table lists the features of Azure SQL Database that are currently in preview. Note Features currently in preview are available under supplemental terms of use, review for legal terms that apply to Azure features that are in beta, preview, or otherwise not yet released into general availability. Azure SQL Database provides previews to give you a chance to evaluate and share feedback with the product group on features before they become generally available (GA). | Feature | Details | | | | | AES keys for transparent data encryption | The TDE protector...",
+      "summary": "Applies to: Azure SQL Database Azure SQL Database Azure SQL Managed Instance SQL Server on Azure VMs This article summarizes the documentation changes associated with new features and improvements in the recent releases of Azure SQL Database. For more information about Azure SQL Database, see What is Azure SQL Database? Tip Deploy Azure SQL Database for free, for the life of your Azure subscription. This free tier provides up to ten free General Purpose databases, each with 100,000 vCore seconds of compute, every month. For more announcements, discussion, and community content, see the Azure SQL Database blog. Preview The following table lists the features of Azure SQL Database that are currently in preview. Note To review the legal terms that apply to Azure features that are in beta, preview, or otherwise not yet released into general availability, see supplemental terms of use. Azure SQL Database provides previews to give you a chance to evaluate and share feedback with the product group on features before they become generally available (GA). | Feature | Details | | | | | Availability metric | Availability is now a metric in the Azure Monitor metrics. Driven by a variety of u...",
       "supporting_urls": [],
       "technology": "azure-sql",
       "title": "What's new in Azure SQL Database?",
@@ -4827,6 +5224,211 @@
       "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
     },
     {
+      "change_type": "updated",
+      "content_hash": "sha256:5e5fcae26e330d98035e15ed326f8ab5b15b7730c0b780fbfd74cae44f989124",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "583246",
+      "id": "azure-updates-azure-sql-583246",
+      "lifecycle": "public-preview",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-28T16:59:02Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure SQL Database",
+        "Feature"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=583246",
+      "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:0a904a11533aedf82d9f6b82d64460dff53366e85520763f986f65ac724fcf87",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "583252",
+      "id": "azure-updates-azure-sql-583252",
+      "lifecycle": "ga",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-15T19:03:39Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure SQL Database",
+        "Feature"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=583252",
+      "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn more.",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:a28ad6714bed090065b6c1ea64b385e5b1cbdad6ede69c79a6d20cbce86217d6",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "583435",
+      "id": "azure-updates-azure-sql-583435",
+      "lifecycle": "ga",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-17T18:17:28Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure SQL Database",
+        "Feature"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=583435",
+      "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:71102779b13a08ba0737a0d5fcbeb3f9fda3e4409e3ff159c89960bc67aedb02",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "583697",
+      "id": "azure-updates-azure-sql-583697",
+      "lifecycle": "ga",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-21T17:59:04Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure SQL Database",
+        "Feature"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=583697",
+      "summary": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:777f0d870bd239ae427451e9bd9a6bb67b8713da86594db61e2b6775cffbbf93",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "583702",
+      "id": "azure-updates-azure-sql-583702",
+      "lifecycle": "ga",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-21T17:58:24Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure SQL Database",
+        "Feature"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=583702",
+      "summary": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
+      "supporting_urls": [],
+      "technology": "azure-sql",
+      "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
       "change_type": "security",
       "content_hash": "sha256:0893b195d5bff80c6fabf0384ab3da2c7ae1fd8c40bbd7d84f0f103142982168",
       "content_type": "security",
@@ -5045,6 +5647,43 @@
         "performance-efficiency"
       ],
       "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "new",
+      "content_hash": "sha256:c865d8f2fc40230dc8dea41a07c835d05222697dbe96780ad54039fb977f23df",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://devblogs.microsoft.com/cosmosdb/?p=13370",
+      "id": "cosmos-db-blog-cosmos-db-455e756d4c35",
+      "lifecycle": "public-preview",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-17T21:20:42Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Azure Cosmos DB for NoSQL"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure Cosmos DB engineering blog",
+      "source_tier": 2,
+      "source_url": "https://devblogs.microsoft.com/cosmosdb/announcing-database-branching-for-the-azure-cosmos-db-emulator-in-public-preview/",
+      "summary": "In AI Agents: Meet the Azure Cosmos DB vNext Emulator, we looked at how a coding agent can start the emulator, load some data and test its changes. What happens when you have two agents working on the same application at the same time? Suppose you ask one agent to apply a 10% discount to [\u2026]",
+      "supporting_urls": [],
+      "technology": "cosmos-db",
+      "title": "Announcing database branching for the Azure Cosmos DB Emulator in public preview!",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
     },
     {
       "change_type": "new",
@@ -5510,7 +6149,7 @@
     },
     {
       "change_type": "updated",
-      "content_hash": "sha256:2a8fca5d5c303421d6449763c8211a5243a9c1649c52d0358f6ba085203d0fd0",
+      "content_hash": "sha256:360844af8ab16b97d7e90e6f7a37486fe27692189550bc451346c93589543b08",
       "content_type": "docs",
       "csa_outcomes": [
         "skilling"
@@ -5520,7 +6159,7 @@
       "external_id": "https://learn.microsoft.com/azure/cosmos-db/",
       "id": "cosmos-db-documentation-cosmos-db-3d7e636fcfce",
       "lifecycle": "unknown",
-      "observed_at": "2026-07-21T11:30:00Z",
+      "observed_at": "2027-01-02T10:33:55Z",
       "published_at": null,
       "publisher": "Microsoft",
       "raw_categories": [
@@ -5533,7 +6172,7 @@
       "source_name": "Azure Cosmos DB documentation",
       "source_tier": 1,
       "source_url": "https://learn.microsoft.com/azure/cosmos-db/",
-      "summary": "Fully managed, distributed NoSQL, relational, and vector database for modern app development. High performance, high availability, and support for open source PostgreSQL, MongoDB, and Apache Cassandra. Build cloud native apps effortlessly. Overview Introduction to Azure Cosmos DB Architecture Vector Database in Azure Cosmos DB Reference Pricing Training Certification Azure Cosmos DB Developer Specialty Training Certification Azure Developer Associate Tutorial AI agents with Azure Cosmos DB Get started Azure Cosmos DB Emulator Get started Azure Cosmos DB Agent Kit APIs Choose from multiple APIs that provide compatibility with popular NoSQL and relational database models for modern applications. NoSQL Build applications using native SQL queries with automatic indexing and schema flexibility for document based workloads. SQL queries Model document data MongoDB Migrate existing MongoDB applications seamlessly with full wire protocol compatibility and familiar MongoDB tools. Supported features and syntax Mapping consistency levels Extension commands See more Apache Cassandra Build highly scalable applications using the Cassandra Query Language (CQL) with automatic global distribution...",
+      "summary": "Fully managed, distributed NoSQL, relational, and vector database for modern app development. High performance, high availability, and support for open source PostgreSQL, MongoDB, and Apache Cassandra. Build cloud native apps effortlessly. Overview Explore Azure DocumentDB (separate service) Overview Introduction to Azure Cosmos DB Architecture Vector Database in Azure Cosmos DB Reference Pricing Tutorial AI agents with Azure Cosmos DB Get started Azure Cosmos DB Emulator Get started Azure Cosmos DB Agent Kit MongoDB compatible applications Start with Azure DocumentDB for MongoDB compatible applications, or explore Azure Cosmos DB for MongoDB (RU) for request unit based workloads. Azure DocumentDB (separate service) Explore Azure DocumentDB first for MongoDB compatible applications. It is a separate managed Azure service. Explore Azure DocumentDB Migrate MongoDB to Azure DocumentDB Azure Cosmos DB for MongoDB (RU) For request unit based workloads, explore Azure Cosmos DB for MongoDB (RU) as a separate alternative. Supported features and syntax Mapping consistency levels Extension commands See more Other Azure Cosmos DB APIs Choose from multiple APIs that provide compatibility wi...",
       "supporting_urls": [],
       "technology": "cosmos-db",
       "title": "Azure Cosmos DB documentation",
@@ -9559,6 +10198,40 @@
     },
     {
       "change_type": "incident",
+      "content_hash": "sha256:b2c748d5ce9f002859d6b74d99d8a61e96ceba2b1d4af5736881ac5372fa69b3",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/m2td10j57zfm",
+      "id": "github-status-history-github-3ca200220523",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-22T16:43:37Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/m2td10j57zfm",
+      "summary": "Dec 22, 16:43 UTC Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. Dec 22, 16:43 UTC Update - Some PRs were seeing Code Scanning/Quality runs missing due to internal errors. We\u2019ve rolled back the change contributing to elevated error rates and have observed full recovery of runs. Dec 22, 16:31 UTC Monitoring - The degradation has been mitigated. We are monitoring to ensure stability. Dec 22, 16:30 UTC Investigating - We are investigating reports of impacted performance for some GitHub services.",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Missing Code Scanning/Quality runs on some PRs",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
       "content_hash": "sha256:c048211df4826b495e34123b0f997e051e524b60dc8b6bc71ca259c4c0feccd8",
       "content_type": "status",
       "csa_outcomes": [
@@ -9959,6 +10632,74 @@
       "supporting_urls": [],
       "technology": "github",
       "title": "Incident with GitHub.com",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:e75113bf6e8f070845fdf45a5838162b9d2f495fb41bb966042969662b6383b5",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
+      "id": "github-status-history-github-6007e5073484",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-17T16:00:00Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
+      "summary": "Dec 17, 16:00 UTC Resolved - On December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and failures on github.com. The affected databases have been restored to a healthy state, and all services have recovered.",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Incident with GitHub Services",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:eb136bcb7fbed76fbca8f96e75684243809db8c3d9abdc27b4f7af4f3905a2b1",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/clgx3d626whl",
+      "id": "github-status-history-github-6bd9cc72c545",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-18T20:30:00Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/clgx3d626whl",
+      "summary": "Dec 18, 20:30 UTC Resolved - On December 18, starting around 19:55 UTC, some users may have encountered errors when pushing commits or using Git Large File Storage (LFS). The errors followed a network infrastructure change we made to curb abusive traffic. Error rates fell as we rolled back the change, and the rollback was complete at approximately 20:13 UTC.",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Incident with GitHub services",
       "waf_pillars": [
         "operational-excellence",
         "reliability"
@@ -11021,6 +11762,40 @@
     },
     {
       "change_type": "incident",
+      "content_hash": "sha256:62a2457986dfdca4a51747e69d18f6a4e2d2debce5fcb8aff6cb9e879fad18c1",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
+      "id": "github-status-history-github-c426ba2443b7",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-16T21:48:33Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
+      "summary": "Dec 16, 21:48 UTC Resolved - On December 16, 2026, from approximately 20:16 to 21:22 UTC, Docker operations on GitHub-hosted runners failed at an elevated rate. During this period, an average of 22% of Docker action steps failed to pull images from Docker Hub. An authentication issue affected image pulls from public Docker Hub repositories. Pulls from private repositories and workflows on self-hosted runners were unaffected. We resolved the authentication issue at 21:17 UTC, and image pull failure rates returned to normal by 21:22 UTC. To reduce the likelihood and impact of similar incidents, we are strengthening how GitHub-hosted runners authenticate with Docker Hub and improving how quickly we detect, escalate, and mitigate these failures. Dec 16, 21:41 UTC Monitoring - The degradation has been mitigated. We are monitoring to ensure stability. Dec 16, 21:41 UTC Update - We are seeing recovery in affected GitHub Actions runs. We are continuing to monitor for full recovery. Dec 16, 21:10 UTC Update - We are investigating reports of users encountering errors doing Docker downloads using Actions Runners. Dec 16, 21:05 UTC Investigating - We are investigating reports of impacted pe...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Disruption with some GitHub services due to Docker outage",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
       "content_hash": "sha256:adcb5b020e433d35aefbcc044c573135625957feda1207914d11656e5c68e7aa",
       "content_type": "status",
       "csa_outcomes": [
@@ -11291,6 +12066,40 @@
     },
     {
       "change_type": "incident",
+      "content_hash": "sha256:4c060fae216b76b0126b844e37059caeea43caa059a37ca22aa64681a24fde28",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
+      "id": "github-status-history-github-f0fdec96dce0",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-13T21:00:32Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
+      "summary": "Dec 13, 21:00 UTC Resolved - On December 13, 2026, from 17:25 through 19:23 UTC, some requests to the webhooks REST API were slow or failed. About 0.54% of requests to the webhooks REST API failed during this period, with a peak one-minute failure rate of 1.65%. Webhook delivery itself was not affected. The requests were slowed by degraded read performance in one region of our cloud database provider. We mitigated the impact by moving reads to a healthy region. We are working to improve our regional failure detection and failover process to reduce time to mitigation. Dec 13, 19:47 UTC Update - We have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions. Dec 13, 19:30 UTC Monitoring - The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability. Dec 13, 19:13 UTC Investigating - We are investigating reports of degraded performance for Webhooks",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Incident with Webhooks",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
       "content_hash": "sha256:9fa7d4c21c67e8006f98cc54b3a2428b193d8c2350b6f05f3b7c9a76cc4644f4",
       "content_type": "status",
       "csa_outcomes": [
@@ -11325,6 +12134,40 @@
     },
     {
       "change_type": "incident",
+      "content_hash": "sha256:ae8971fb477812a6d9ff3be3e52b5926969fe672e7a573a361da2f9473bb48c1",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/7tc25rmr251l",
+      "id": "github-status-history-github-f315a0a418e3",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-31T00:19:06Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/7tc25rmr251l",
+      "summary": "Dec 31, 00:19 UTC Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. Dec 31, 00:11 UTC Update - Most users should now be fully recovered. The backlog has cleared on all but one partition. Some GitHub Actions jobs may still experience delayed start times while the remaining backlog clears. Dec 30, 23:38 UTC Update - We\u2019re continuing to see recovery in GitHub Actions job startup times as the queue of waiting jobs continues to drain. Until the queue is cleared, some jobs may still take longer than usual to start. Dec 30, 22:56 UTC Update - Some GitHub Actions jobs may still experience delays before runners are assigned. We are continuing to roll out a mitigation broadly and are seeing faster run starts on pods where it has been applied. Dec 30, 22:21 UTC Update - Some GitHub Actions jobs may still experience delays before runners are assigned. We\u2019ve successfully tested a mitigation at small scale and are rolling it out more broadly. We\u2019re monitoring its impact as the rollout progresses. Dec 30, 21:27 UTC Update - We have identified a cause for...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Run start delays for Actions runners",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
       "content_hash": "sha256:7bf42716e4f06df1278a285166b1b00c07c8680822cad504cacccf5b9c4c09fd",
       "content_type": "status",
       "csa_outcomes": [
@@ -11351,6 +12194,40 @@
       "supporting_urls": [],
       "technology": "github",
       "title": "Incident with several GitHub Services",
+      "waf_pillars": [
+        "operational-excellence",
+        "reliability"
+      ],
+      "why_it_matters": "Service degradation can affect delivery confidence and operational readiness."
+    },
+    {
+      "change_type": "incident",
+      "content_hash": "sha256:390cb8d52c8ef4c29fe8a54530b273e96f4efedbf993a7e337e7551dfb611e35",
+      "content_type": "status",
+      "csa_outcomes": [
+        "blocker-mitigation",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
+      "id": "github-status-history-github-f4a1286eca89",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-30T16:21:37Z",
+      "publisher": "GitHub",
+      "raw_categories": [],
+      "recommended_action": "Check live status and personalized Service Health before advising a customer.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "GitHub incident history",
+      "source_tier": 1,
+      "source_url": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
+      "summary": "Dec 30, 16:21 UTC Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available. Dec 30, 16:09 UTC Update - Backfill of runner group setting updates are complete. Dec 30, 16:09 UTC Monitoring - The degradation affecting Actions has been mitigated. We are monitoring to ensure stability. Dec 30, 14:49 UTC Update - Mitigations have been rolled out and runner group updates going forward are working correctly for all customers. Teams are working to backfill missed actions runner group setting updates in the next hour for full mitigation. For immediate recovery, customers can make a change to one of their runner groups to trigger an update without waiting for the backfill. Dec 30, 14:01 UTC Update - Teams continue to investigate reports of delays in Actions runner group updates Dec 30, 13:16 UTC Update - Teams continue to investigate reports of delays in Actions runner group updates. Dec 30, 12:44 UTC Update - We are continuing to investigate the reports of delays in Actions runner group updates. Dec 30, 12:13 UTC Update - We are investigating reports of del...",
+      "supporting_urls": [],
+      "technology": "github",
+      "title": "Delays in Actions runner group updates",
       "waf_pillars": [
         "operational-excellence",
         "reliability"
@@ -11936,6 +12813,47 @@
     },
     {
       "change_type": "new",
+      "content_hash": "sha256:59155d857b72841be407f958c8bc757817c50514a69326560af824422fc86f3a",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "571509",
+      "id": "azure-updates-postgresql-571509",
+      "lifecycle": "public-preview",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-17T16:34:18Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "In preview",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure Database for PostgreSQL",
+        "Feature"
+      ],
+      "recommended_action": "Review preview terms, regions, limitations, and support before proposing a customer pilot.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=571509",
+      "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
+      "supporting_urls": [],
+      "technology": "postgresql",
+      "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
+    },
+    {
+      "change_type": "new",
       "content_hash": "sha256:9d27d5d70ea76e98362982b6ac88cea93a85a0883c02ac51eaeb5f412914420f",
       "content_type": "update",
       "csa_outcomes": [
@@ -12058,8 +12976,49 @@
       "why_it_matters": "A preview can inform roadmap and technical validation, but is not a production commitment."
     },
     {
+      "change_type": "new",
+      "content_hash": "sha256:73dbd09252cead3e1f3d4bbb352a4d385bdf798e1cd2a3226c7252b6bfa541bd",
+      "content_type": "update",
+      "csa_outcomes": [
+        "architecture",
+        "opportunity",
+        "skilling"
+      ],
+      "customer_impact": "medium",
+      "effective_at": null,
+      "external_id": "580100",
+      "id": "azure-updates-postgresql-580100",
+      "lifecycle": "ga",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-14T18:39:50Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "Launched",
+        "Databases",
+        "Hybrid + multicloud",
+        "Azure Database for PostgreSQL",
+        "Feature"
+      ],
+      "recommended_action": "Confirm regional availability and evaluate it against active customer architectures.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Microsoft Azure Updates",
+      "source_tier": 1,
+      "source_url": "https://azure.microsoft.com/updates?id=580100",
+      "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+      "supporting_urls": [],
+      "technology": "postgresql",
+      "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+      "waf_pillars": [
+        "operational-excellence",
+        "performance-efficiency"
+      ],
+      "why_it_matters": "A generally available capability may remove a blocker or create an expansion opportunity."
+    },
+    {
       "change_type": "updated",
-      "content_hash": "sha256:8cb48525cd0419ffa002cf89999f5e09e317cada995ca0ce145f4ec4c03c79c2",
+      "content_hash": "sha256:a58a1a50fd4db4b8df7efb1b3d8400ca1c7c2d22d6944ffbaf75337c56c4d9fd",
       "content_type": "docs",
       "csa_outcomes": [
         "skilling"
@@ -12069,7 +13028,7 @@
       "external_id": "https://learn.microsoft.com/azure/postgresql/release-notes/release-notes",
       "id": "postgresql-release-notes-postgresql-4bea7406a2af",
       "lifecycle": "unknown",
-      "observed_at": "2026-10-02T09:53:07Z",
+      "observed_at": "2027-01-02T10:33:55Z",
       "published_at": null,
       "publisher": "Microsoft",
       "raw_categories": [
@@ -12082,7 +13041,7 @@
       "source_name": "Azure Database for PostgreSQL release notes",
       "source_tier": 1,
       "source_url": "https://learn.microsoft.com/azure/postgresql/release-notes/release-notes",
-      "summary": "This article highlights the latest updates and enhancements for Azure Database for PostgreSQL service, including new feature releases, supported engine versions, available extensions, and other important announcements. Release: September 2026 Preview PgBouncer client connections monitoring metric ( client connections total ) is now available. Discovery and monitoring for Azure Database for PostgreSQL flexible server in the Database Hub in Microsoft Fabric is now available. For more information, see Monitor an Azure Database for PostgreSQL flexible server in the Database Hub. Release: August 2026 General availability Support for latest minor versions 18.6, 17.11, 16.15, 15.19, and 14.24. ^$^ Pre upgrade validation checks to identify upgrade blocking problems before starting a major version upgrade. Release: July 2026 General availability Support for new PgBouncer in Azure Database for PostgreSQL 1.25.2. ^$^ Release: June 2026 General availability Support for latest minor versions 18.4, 17.10, 16.14, 15.18, and 14.23. ^$^ Microsoft Defender Cloud Security Posture Management (CSPM) assessments in Azure Database for PostgreSQL Support for view upcoming maintenance Support for view m...",
+      "summary": "This article highlights the latest updates and enhancements for Azure Database for PostgreSQL service, including new feature releases, supported engine versions, available extensions, and other important announcements. Release: December 2026 General availability Support for latest minor versions 18.7, 17.12, 16.16, 15.20, and 14.25. ^$^ Preview PostgreSQL 19 is available in preview for new servers and in place major version upgrades in Australia Central 2, Australia East, Australia Southeast, Austria East, Brazil Southeast, Canada Central, Central India, Central US, East Asia, East US, East US 2, North Europe, and West Central US. Enhanced Burstable compute tier (Basv2) is now available in preview for Azure Database for PostgreSQL Flexible Server. Basv2 introduces new compute configurations, including a 2 vCore option with 1 GiB of memory, providing a more cost effective option for workloads with low or variable CPU utilization. Release: November 2026 Preview Support for PostgreSQL 19 is now available in preview. At launch, PostgreSQL 19 was available only in the East Asia region. General availability Support for new PgBouncer in Azure Database for PostgreSQL 1.26.1. ^$^ The Azu...",
       "supporting_urls": [],
       "technology": "postgresql",
       "title": "Release notes - Azure Database for PostgreSQL flexible server",
@@ -12197,6 +13156,40 @@
     },
     {
       "change_type": "new",
+      "content_hash": "sha256:76bec33f875883c99d577d3c080c753720dd9a1fe596450ddaa2ad987294d5a8",
+      "content_type": "release-note",
+      "csa_outcomes": [
+        "skilling"
+      ],
+      "customer_impact": "low",
+      "effective_at": null,
+      "external_id": "482212056",
+      "id": "azure-quantum-python-releases-quantum-482212056",
+      "lifecycle": "unknown",
+      "observed_at": "2027-01-02T10:33:55Z",
+      "published_at": "2026-12-14T19:57:22Z",
+      "publisher": "Microsoft",
+      "raw_categories": [
+        "release"
+      ],
+      "recommended_action": "Review the canonical source and update reusable guidance when the change is relevant.",
+      "regions": [],
+      "review_state": "machine-draft",
+      "sensitivity": "public",
+      "source_name": "Azure Quantum Python SDK releases",
+      "source_tier": 2,
+      "source_url": "https://github.com/microsoft/azure-quantum-python/releases/tag/azure-quantum_v3.14.0",
+      "summary": "What's Changed Remove custom storage account support in favor of workspace linked storage by @v elegacheva in https://github.com/microsoft/azure quantum python/pull/774 Full Changelog : https://github.com/microsoft/azure quantum python/compare/azure quantum v3.13.0...azure quantum v3.14.0",
+      "supporting_urls": [],
+      "technology": "quantum",
+      "title": "azure-quantum_v3.14.0",
+      "waf_pillars": [
+        "operational-excellence"
+      ],
+      "why_it_matters": "The change may affect current guidance, readiness material, or customer conversations."
+    },
+    {
+      "change_type": "new",
       "content_hash": "sha256:41ede0f5114686596c7ab6bddd85c85b649a3fa17cfbf724ca43c06b15105288",
       "content_type": "release-note",
       "csa_outcomes": [
@@ -12299,7 +13292,7 @@
     },
     {
       "change_type": "updated",
-      "content_hash": "sha256:a775d321b55edead3a862b5291f03549d94d2dcdad0e762e148daddbe36f7144",
+      "content_hash": "sha256:4d0001c1606066ec956f94a0f5718b29fcb0e44ba1f643dd172d519cb372a56c",
       "content_type": "docs",
       "csa_outcomes": [
         "skilling"
@@ -12309,7 +13302,7 @@
       "external_id": "https://learn.microsoft.com/azure/quantum/release-notes",
       "id": "quantum-release-notes-quantum-e114cc8babb1",
       "lifecycle": "unknown",
-      "observed_at": "2026-07-21T11:30:00Z",
+      "observed_at": "2027-01-02T10:33:55Z",
       "published_at": null,
       "publisher": "Microsoft",
       "raw_categories": [
@@ -12322,7 +13315,7 @@
       "source_name": "QDK and Azure Quantum release notes",
       "source_tier": 1,
       "source_url": "https://learn.microsoft.com/azure/quantum/release-notes",
-      "summary": "The release notes outline updates to the Microsoft Quantum Development Kit (QDK) and the Azure Quantum service. For 'getting started' instructions, see Set up Azure Quantum. For instructions on how to update your QDK to the latest version, see Update the Microsoft Quantum Development Kit to the latest version. For the latest QDK and Azure Quantum release notes, see the GitHub qsharp repository. For the latest azure quantum Python package release notes, see the GitHub azure quantum python repository.",
+      "summary": "The release notes outline updates to the Microsoft Quantum Development Kit (QDK) and the Azure Quantum service. For setup and upgrade instructions, see How to install and update the QDK. For the latest QDK and Azure Quantum release notes, see the GitHub qsharp repository. For the latest azure quantum Python package release notes, see the GitHub azure quantum python repository.",
       "supporting_urls": [],
       "technology": "quantum",
       "title": "Release notes for the Microsoft Quantum Development Kit (QDK) and Azure Quantum",
